@@ -18,7 +18,7 @@ Lantern uses Markdown as a typesetting format for publishing and [Pandoc](https:
 
 > "Markdown is intended to be as easy-to-read and easy-to-write as is feasible. Readability, however, is emphasized above all else. A Markdown-formatted document should be publishable as-is, as plain text, without looking like it’s been marked up with tags or formatting instructions." - [John Gruber](https://daringfireball.net/projects/markdown/syntax#philosophy) (one of Markdown's original creators)
 
-> Plain text files have many advantages over other formats. For one, they are readable on virtually all devices. They have also withstood the test of time better than other file types – if you’ve ever tried to open a document saved in a legacy word processor format, you’ll be familiar with the compatibility challenges involved. [@simpkin_getting_2015]
+> "Plain text files have many advantages over other formats. For one, they are readable on virtually all devices. They have also withstood the test of time better than other file types – if you’ve ever tried to open a document saved in a legacy word processor format, you’ll be familiar with the compatibility challenges involved." - Sarah Simpkin, "[Getting Started with Markdown](https://programminghistorian.org/en/lessons/getting-started-with-markdown)"
 
 ## Credits
 
