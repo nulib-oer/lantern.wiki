@@ -66,7 +66,9 @@ Your Lantern project is automatically configured to build a website for your pro
 ![image](https://user-images.githubusercontent.com/24395592/148438988-18bed12a-2dc1-4132-b8b6-afd80ec4fdbf.png)
 
 - Click on the "Pages" button in the sidebar
-- Change the "Source" setting from "None" to `Branch: gh-pages` then click "Save"
+- In the "Source" drop-down menu, select `gh-pages`
+- Keep the section drop-down menu option as: `/(root)`
+- Click save
 
 ![image](https://user-images.githubusercontent.com/24395592/148439169-f43b2a1a-eff0-4f93-ba0c-93559f9eb7fe.png)
 
@@ -74,3 +76,6 @@ In a minute or two, your project's website will be available at the URL provided
 
 > The URL for your website will be generate based on your GitHub username and your project's repository name. For example, if your username is "ma3b3" and your repository name is "lantern-test", the URL for your website will be https://ma3b3.github.io/lantern-test/
 
+## Updating Your Project
+
+Each update to your project files represents a _commit_. A commit is a snapshot of a repository. Each commit is an opportunity to briefly log the purpose of your changes to the repository, which is helpful for keeping track of the project's development. Whenever you commit a change to any of the files in your project's repository, GitHub will run the Lantern script to automatically regenerate your publication's output formats and update your website. 
