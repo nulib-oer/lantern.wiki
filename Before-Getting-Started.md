@@ -1,3 +1,9 @@
+Word processing formats like `.docx`, `.odt`, or `.rtf` are helpful to authors for writing their manuscripts, but can be problematic for digital production and archiving. Editors like Microsoft Word and Google Docs obscure the semantic elements of the document. Word processing formats like `.docx` risk becoming obsolete over time. 
+
+For example, a Microsoft Word document might visually display a subheading using centered horizontal alignment and a bold typeface. While sighted people may be able to understand this as a heading, screen-readers wouldn't be able to distinguish it from any other paragraph in the document. Document markup identifies semantic elements explicitly through the use of tags. 
+
+> The idea is to identify logical structures in your document (a title, sections, subsections, footnotes, etc.), mark them with some unobtrusive characters, and then “compile” the resulting text with a typesetting interpreter which will format the document consistently, according to a specified style. ---Dennis Tenen and Grant Wythoff, "[Sustainable Authorship in Plain Text using Pandoc and Markdown](https://programminghistorian.org/en/lessons/sustainable-authorship-in-plain-text-using-pandoc-and-markdown)"
+
 Lantern uses Markdown (`.md`) to format and structure the text content of OER projects. Since most authors use word processing software, Lantern provides a method to convert your manuscript files from Microsoft Word (`.docx`)/ Google Doc (`.odt`) formats to Markdown automatically. But first, you'll need to apply a few style conventions to the manuscript files. Of course, you can skip this step if you already have markdown files ready to go.  
 
 ## Prerequisites
