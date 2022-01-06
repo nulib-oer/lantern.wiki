@@ -2,6 +2,8 @@ Welcome to the Lantern documentation wiki. Lantern is a toolkit and template for
 
 > "[Minimal computing](https://go-dh.github.io/mincomp/about/)" is a theoretical framework that places constraints on hardware and software choices in order to prioritize the longevity of digital texts, the prevention of third-party vendor reliance, the mitigation of technological obsolescence, and the maintenance of systems. Lantern applies this framework to the production of OER.
 
+**No prior coding experience is required to begin publishing OER with Lantern.** This toolkit provides all of the necessary instructions, templates, and scripts to begin publishing and sharing OER.
+
 ## Features
 
 - **Free:** Lantern uses open source software and free-of-charge web services for processing, building, deploying, and hosting open textbooks. 
