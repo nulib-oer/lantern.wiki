@@ -47,6 +47,14 @@ There are two ways to edit files on GitHub using the web interface. Both of thes
 
 ![Open VS Studio in the Browser on any GitHub repository](https://user-images.githubusercontent.com/856858/130119109-4769f2d7-9027-4bc4-a38c-10f297499e8f.gif)
 
+To exit this editor, click on the "Application Menu"
+
+![Application Menu hamburger icon](https://user-images.githubusercontent.com/24395592/148450246-077b212f-e1f2-4ceb-a6de-f3c08831bb9d.png)
+
+And select "Go to Repository"
+
+![Application menu drop-down options](https://user-images.githubusercontent.com/24395592/148450386-27d44d92-d3c5-4311-9399-7cc0ed141ce7.png)
+
 ## Give Your Project a Title
 
 Your final project will need bibliographic metadata in order to be indexed by search engines and library catalogs. Lantern stores metadata about the OER in a YAML file (`metadata.yml`). The information stored in the YAML file will be used to fill the templates for each of the publication formats. If this is your first time encountering YAML, we recommend watching [this short video](https://youtu.be/cdLNKUoMc6c).
