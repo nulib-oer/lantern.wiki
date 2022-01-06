@@ -1,6 +1,4 @@
-Welcome to the Lantern documentation wiki. This is where you can find information about using Lantern for your OER projects.
-
-Lantern is a [Pandoc](https://pandoc.org) template and production toolkit for making open textbooks. Lantern applies [minimal computing](https://go-dh.github.io/mincomp/about/) techniques to [OER](https://en.wikipedia.org/wiki/Open_educational_resources) publishing.
+Welcome to the Lantern documentation wiki. This is where you can find information about using Lantern for your OER projects. Lantern is a toolkit and template for using [Pandoc](https://pandoc.org) to make [OER](https://en.wikipedia.org/wiki/Open_educational_resources) textbooks. Lantern applies [minimal computing](https://go-dh.github.io/mincomp/about/) techniques to [OER](https://en.wikipedia.org/wiki/Open_educational_resources) publishing.
 
 > "[Minimal computing](https://go-dh.github.io/mincomp/about/)" is a theoretical framework that places constraints on hardware and software choices in order to prioritize the longevity of digital texts, the mitigation of technological obscolescence, and the maintenance of systems. Lantern applies this framework to the production of OER.
 
