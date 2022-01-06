@@ -34,3 +34,43 @@ Your new repository comes with a few files and folders you'll be using to add an
 - `settings/`: Contains [Pandoc Default settings](https://pandoc.org/MANUAL.html#default-files) and options for specifying how Pandoc should handle the input and output files, including things like PDF page settings and default labels (e.g. "Contents").
 - `lib/`: Contains technical files required by Lantern to process your project's output formats, such as scripts, styles, and dependencies.
 - `.github/workflows`: Do not edit these files unless you know what you are doing. They contain instructions for running [GitHub Actions](https://github.com/features/actions) whenever a file in your repository is updated, such as rebuilding your publication outputs. 
+
+## Editing Files
+
+There are two ways to edit files on GitHub using the web interface. Both of these methods will allow you to edit the files in plain-text mode directly using your web browser.
+
+1. Click on the file you wish to edit, then click on the Pencil icon: 
+
+![Edit File Button on GitHub](https://user-images.githubusercontent.com/24395592/148437053-dc32144a-ccc6-4510-832e-c98350114898.png)
+
+2. Use [GitHub's built-in Visual Studio Code](https://github.com/github/dev) text editor by press the `.` key:
+
+![Open VS Studio in the Browser on any GitHub repository](https://user-images.githubusercontent.com/856858/130119109-4769f2d7-9027-4bc4-a38c-10f297499e8f.gif)
+
+## Give Your Project a Title
+
+Your final project will need bibliographic metadata in order to be indexed by search engines and library catalogs. Lantern stores metadata about the OER in a YAML file (`metadata.yml`). The information stored in the YAML file will be used to fill the templates for each of the publication formats. If this is your first time encountering YAML, we recommend watching [this short video](https://youtu.be/cdLNKUoMc6c).
+
+- Open the `metadata.yml` file in the online editor using one of the methods described above
+- Give your project a title, but changing the text following the `:` on line 3 of the file
+- Commit the change to the file so that it save a new version of your project in your repository (you can commit directly to the main branch)
+
+> Hint: YAML needs to be valid, so if you ever hit an error, it's a good idea to check the YAML code you're using with a [YAML validation tool](https://jsonformatter.org/yaml-validator). 
+
+## Set Up Your Project's Website
+
+Your Lantern project is automatically configured to build a website for your project, but you'll need to enable the [GitHub Pages](https://pages.github.com/) service in order for the website to become available.
+
+- Click on the "Settings" tab on your repository
+
+![image](https://user-images.githubusercontent.com/24395592/148438988-18bed12a-2dc1-4132-b8b6-afd80ec4fdbf.png)
+
+- Click on the "Pages" button in the sidebar
+- Change the "Source" setting from "None" to `Branch: gh-pages` then click "Save"
+
+![image](https://user-images.githubusercontent.com/24395592/148439169-f43b2a1a-eff0-4f93-ba0c-93559f9eb7fe.png)
+
+In a minute or two, your project's website will be available at the URL provided near the top of that page.
+
+> The URL for your website will be generate based on your GitHub username and your project's repository name. For example, if your username is "ma3b3" and your repository name is "lantern-test", the URL for your website will be https://ma3b3.github.io/lantern-test/
+
