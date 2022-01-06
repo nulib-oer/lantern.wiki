@@ -1,34 +1,35 @@
-Lantern uses Markdown (`.md`)to add structure and semantics to the content files. Lantern provides a method to convert your manuscript files from Microsoft Word/ Google Doc formats to Markdown automatically. But first, you'll need to apply a few conventions. Of course, you can skip this step if you already have markdown files ready to go.  
+Lantern uses Markdown (`.md`) to format and structure the text content of OER projects. Since most authors use word processing software, Lantern provides a method to convert your manuscript files from Microsoft Word (`.docx`)/ Google Doc (`.odt`) formats to Markdown automatically. But first, you'll need to apply a few style conventions to the manuscript files. Of course, you can skip this step if you already have markdown files ready to go.  
 
-## Preparing Your Manuscript Files
+## Prerequisites
 
 If you're starting with `.docx` or `.odt` files, you'll need the ability to open the files and apply styles to chapter contents, such as headings. We recommend [Microsoft Word](https://www.microsoft.com/en-us/microsoft-365/word?rtc=1) because of it's popularity, but cost-free options like [Libre Office](https://www.libreoffice.org/) or [Google Docs](https://www.google.com/docs/about/) will also work. 
 
 ## File Naming and Organization
 
-Each chapter of your textbook needs to be it's own separate file. To make things easier, we recommend separating each chapter as Microsoft Word files using the following naming convention:
+Each chapter of your project needs to be it's own separate file. To make things easier, we recommend separating each chapter as Microsoft Word files using the following naming convention:
 
 | Naming Convention              | Example                  |
 |--------------------------------|--------------------------|
 | `[number]-[chapter-name].docx` | `010-first-chapter.docx` |
 
-Lantern's conversion process between `.docx` and `.md` will retain the file names and, ultimately, the chapter order. We recommend padding your chapter numbers with a trailing `0` so that you have some flexibility with inserting new chapters without renaming all of the files. 
+Lantern's conversion process between `.docx` and `.md` will retain the file names and, ultimately, the chapter order. We recommend padding your chapter numbers with a trailing `0` so that you have some flexibility with inserting new chapters at a later stage without renaming all of the files. 
 
-## Chapter Styles
+## Styles
 
-We recommend applying standardized styles to some elements of your chapters before adding them to your project repository. Styles provide visual structure to the text, and they also add semantic elements on the backend that can be more easily converted into Markdown format. In addition, applying styles will help to make your final OER accessible to everyone.
+We recommend applying standardized styles to some elements of your chapters before adding them to your project repository. Styles provide visual structure to the text, and they also add semantic elements on the backend that can be more easily converted into Markdown format. Applying styles will help to make your final OER accessible to everyone.
 
 Use styles for the following content types:
 
--   Chapter Titles
--   Headings
--   Body/paragraph text
+- Chapter Titles
+- Section/ subsection Headings
+- Paragraphs
 
 Use Word's native formatting tools for the following:
 
--   Footnotes & endnotes
--   Bulleted lists
--   Italics and bold
+- Footnotes & endnotes
+- Bulleted lists
+- Italics and bold
+- Block Quotes
 
 ## Adding a title, subtitle, and headings
 
