@@ -79,3 +79,5 @@ In a minute or two, your project's website will be available at the URL provided
 ## Updating Your Project
 
 Each update to your project files represents a _commit_. A commit is a snapshot of a repository. Each commit is an opportunity to briefly log the purpose of your changes to the repository, which is helpful for keeping track of the project's development. Whenever you commit a change to any of the files in your project's repository, GitHub will run the Lantern script to automatically regenerate your publication's output formats and update your website. 
+
+> If you accidentally make an error in your code, you will receive a message from GitHub to your email address informing you of the error. It's nothing to worry about; it happens all the time! If the error is something you can't resolve on your own, or you have questions, [let us know by making a post in the Discussion forum](https://github.com/nulib-oer/lantern/discussions).
