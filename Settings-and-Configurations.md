@@ -32,3 +32,13 @@ linkcolor: Sapphire
 # available colors: https://wiki.contextgarden.net/Color#Crayola_crayon_colors
 linkstyle: bold # normal, bold, slanted, boldslanted, type, cap, small
 ```
+
+## Format-specific Settings
+
+Lantern uses [Pandoc's Default Files](https://pandoc.org/MANUAL.html#default-files) feature to store configurations for each output format:
+
+- [`settings/html.yml`](https://github.com/nulib-oer/lantern/blob/main/settings/html.yml)
+- {`settings/latex.yml`](https://github.com/nulib-oer/lantern/blob/main/settings/latex.yml)
+- [`settings/epub.yml`](https://github.com/nulib-oer/lantern/blob/main/settings/epub.yml)
+- [`settings/docx.yml`](https://github.com/nulib-oer/lantern/blob/main/settings/docx.yml)
+- [`settings/context.yml`](https://github.com/nulib-oer/lantern/blob/main/settings/context.yml)
