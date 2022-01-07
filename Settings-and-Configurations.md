@@ -1,5 +1,16 @@
 Lantern provides several files that can be used to adjust the settings and configurations for each output format. The [`settings/config.yml`](https://github.com/nulib-oer/lantern/blob/main/settings/config.yml) file contains options for various options available in [Pandoc](https://pandoc.org/MANUAL.html#options) and [pandoc-crossref](https://lierdakil.github.io/pandoc-crossref/). 
 
+## Output File Settings
+
+The [`lantern.sh`](https://github.com/nulib-oer/lantern/blob/main/lantern.sh) script includes a settings that govern the actual files that are generated from Lantern. These include:
+
+- `output_filename`: Specify the filename for all output formats, except HTML. Default is `'text'`
+
+- `output_directory`: Specify the directory name to which the output files will be written. Default is `'public'`
+
+- `output_formats`: List of formats you want to Lantern to generate. Default is `'html'`. for all formats, change to `'html pdf epub docx markdown oai'`
+
+
 ## Publication Settings
 
 - `lang`: Identifies the main language of the document using IETF language tags (following the [BCP 47](https://www.rfc-editor.org/info/bcp47) standard), such as en or en-GB. 
