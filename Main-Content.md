@@ -1,4 +1,30 @@
-This section covers formatting guidelines for basic content elements within the project. 
+You can use a word processor to prepare and format documents before they're converted to Markdown files, but you will need to learn some basic Markdown syntax in order to clean up your conversions and create more complex elements within your project, such as tables and math equations.
+
+Writing in Markdown should be thought of as giving your content structure, not style. You use Markdown for headings, links, lists, footnotes, etc. Special characters like en- and em-dashes, and diacritics work fine in Markdown and in Lantern. 
+
+Example content in Markdown syntax:
+
+```
+# Chapter Title
+
+Introductory paragraph text with **bold** and *italic* text.
+
+## Section Heading
+
+Introductory paragraph for the section. 
+
+Another paragraph, but with a [link to a website](https://example.com).
+
+### Subsection Heading
+
+More content, but in list form:
+
+- list item
+- list item
+- list item
+```
+
+Lantern provides guidance and tools to simplify the conversion process from common word processing formats (`.docx` or `.odt`) to Markdown. The conversions won't be perfect, but they'll save you a lot of time and make your documents more accessible. Since Lantern uses Pandoc as it's Markdown processor, we'll be using [Pandoc's Markdown](https://pandoc.org/MANUAL.html#pandocs-markdown) to format our textbooks. 
 
 ## Chapter Title
 
