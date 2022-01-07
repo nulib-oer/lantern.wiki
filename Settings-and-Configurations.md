@@ -1,4 +1,4 @@
-Lantern provides several files that can be used to adjust the settings and configurations for each output format. The [`settings/config.yml`](https://github.com/nulib-oer/lantern/blob/main/settings/config.yml) file contains options for various options available in [Pandoc](https://pandoc.org/MANUAL.html#options) and [pandoc-crossref](https://lierdakil.github.io/pandoc-crossref/). 
+Lantern provides several files that can be used to adjust the settings and configurations for each output format. 
 
 ## Output File Settings
 
@@ -12,6 +12,8 @@ The [`lantern.sh`](https://github.com/nulib-oer/lantern/blob/main/lantern.sh) sc
 
 
 ## Publication Settings
+
+The [`settings/config.yml`](https://github.com/nulib-oer/lantern/blob/main/settings/config.yml) file contains options for various options available in [Pandoc](https://pandoc.org/MANUAL.html#options) and [pandoc-crossref](https://lierdakil.github.io/pandoc-crossref/). 
 
 - `lang`: Identifies the main language of the document using IETF language tags (following the [BCP 47](https://www.rfc-editor.org/info/bcp47) standard), such as en or en-GB. 
 
