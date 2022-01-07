@@ -1,4 +1,4 @@
-The primary metadata file is `metadata.yml`. This is a YAML file that is intended to store data in key-value paires according to strict formatting rules. We recommend [this quick video](https://youtu.be/cdLNKUoMc6c) on YAML syntax for beginners. 
+The primary metadata file is `metadata.yml`. This is a YAML file that is intended to store data in key-value paires according to strict formatting rules. We recommend [this quick video](https://youtu.be/cdLNKUoMc6c) on YAML syntax for beginners. We also provide [a YAML guide](https://github.com/nulib-oer/lantern/wiki/Metadata/#yaml-guide) below.
 
 > Tip: You can add placeholder information in the file by using the comment syntax. Add a hashtag symbol (`#`) at the beginning of a line to write notes or draft metadata that **will** be saved in the file, but **won't** be used by Lantern to build your project.
 
@@ -59,4 +59,97 @@ You can define your own metadata by editing `metadata.yml` and the relevant temp
     - `name`: The name of the publishing organization
     - `location`: The location of the publishing organization
     - `website`: The website of the publishing organization
-    - `disclaimer`: The disclaimer used by the publishing organization on its publications. Format this field as a literal block, where the key is followed by a space and a pipe character (`|`), and the value is on a new line, indented.
+    - `disclaimer`: The disclaimer used by the publishing organization on its publications. Format this field as a literal block, where the key is followed by a space and a pipe character (`|`), and the value is on a new line, indented.\
+
+## YAML Guide
+
+YAML's syntax is organized in key-value pairs: 
+
+- the **key** defines the metadata field used by the output templates
+- the **value** captures the information about your project
+
+The key must **always** be followed by a colon and a space. There are a number of rules that help with writing valid YAML, such as rules for indentations and spaces. Here are a few: 
+
+- YAML keys should use all lowercase letters
+- If the name of the key involves more than one word, the words should be separated by hyphens (i.e. with kebab-case, such as `reference-section-title`)
+- Two key value-pairs **cannot** be in the same line. 
+- If a key holds multiple values, each value must appear in a new line, intended, and preceded by a dash and a space. 
+
+### Single Value Metadata Fields
+
+> Examples of single value metadata fields: `title`, `subtitle`, `doi`.
+
+A single-value field is structured like this:
+
+```
+key: value
+```
+
+For example, the title for a textbook called "Theories of Relativity" would be expressed like this in a YAML file:
+
+```yaml
+title: Theories of Relativity
+```
+
+The key begins a new line in the YAML file and is separated by the value with a colon (`:`) and a space. The value can be a string, [with or without quotations](https://www.yaml.info/learn/quote.html) (quotations can be useful for capturing literal strings, especially if the string of text includes a colon, apostrophe, or other special character). YAML technically can store data types other than strings, but Lantern is mostly concerned with strings of text. 
+
+### Multiple Value Metadata Fields
+
+> Examples of multiple Value Fields: `author`, `keywords`, `subjects`.
+
+Some metadata fields have more than one value. The metadata field for `keywords`, for example, can have multiple values:
+
+```yaml
+keywords:
+    - textbooks
+    - oer
+    - digital publishing
+```
+
+Each value for `keywords` is identified as a list item. The list item needs to be on a new line, indented, and begin a hyphen symbol (`-`) followed by a space. Some of Lantern's multiple value fields include more specificity. For example, an `author` can have a `name` and an `affiliation`. Here's how Lantern expresses multiple authors in YAML:
+
+```yaml
+author:
+    -   name: Chris Diaz
+        affiliation: Northwestern University
+    -   name: Lauren McKeen McDonald
+        affiliation: Northwestern University
+```
+
+Again, each item in the `author` list is distinguished by the hyphen (`-`). 
+
+### Special Characters and Paragraphs
+
+> Examples of single value metadata fields: `description` and `disclaimer`.
+
+Some characters (like colons, apostrophes, asterisks, or quotations) can cause issues with YAML validation. You might want to use these characters for your titles, subtitles, and description values.
+
+Consider the following titles:
+
+- QUEER HAPPINESS AND SUPPORT: Examining Happiness in LGBTQ+ People and its Relationship with Worsened Parental Relationships After Coming Out (2021)
+
+- Entering the "Real World": An Empirical Investigation of College Graduates' Satisfaction with Life (2010)
+
+- J.D Salinger's novel *The Catcher in the Rye* and the presentation of the crisis of adolescence
+
+These examples contain special characters, specifically quotations, colons and plus signs. The easiest way of avoiding issues with special characters is by using YAML's [literal block](https://learnxinyminutes.com/docs/yaml/) syntax. This syntax uses a pipe character and a new indented block of text to capture a the text with special characters:
+
+```yaml
+literal-block: |
+    This entire "block of text" will be the value of the 'literal-block' key,
+    with line breaks being preserved+
+
+    The literal continues until de-dented, and the leading indentation is
+    stripped:
+
+        Any lines that are 'more-indented' keep the rest of their indentation -
+        these lines will be indented by 4 spaces.
+```
+
+Literal blocks are also useful for writing values of metadata fields that involve entire paragraphs, such as the abstracts.
+
+### YAML Validation
+
+Lantern scripts will produce errors if your `metadata.yml` file is not using valid syntax. This is a common error that you shouldn't worry about if you encounter it (you almost certainly will!). Because pretty much everyone struggles with this, the internet offers countless online YAML valdation tools ([like this one](https://jsonformatter.org/yaml-formatter)) that you can use to help figure out where your syntax might be off. 
+
+If you want to know more about YAML's capabilities in contexts beyond Lantern you can watch this [video](https://www.youtube.com/watch?v=2JE66WFpaII&feature=emb_imp_woyt) or visit this [tutorial](https://www.tutorialspoint.com/yaml/index.htm).
