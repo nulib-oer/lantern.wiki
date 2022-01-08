@@ -8,8 +8,53 @@ The [`lantern.sh`](https://github.com/nulib-oer/lantern/blob/main/lantern.sh) sc
 
 - `output_directory`: Specify the directory name to which the output files will be written. Default is `'public'`
 
-- `output_formats`: List of formats you want to Lantern to generate. Default is `'html'`. for all formats, change to `'html pdf epub docx markdown oai'`
+### Output Formats
 
+By default, Lantern will only generate an HTML version of your project. You can generate PDF, EPUB, and DOCX versions of your project by editing two files in the repository: [`lantern.sh`](https://github.com/nulib-oer/lantern/blob/main/lantern.sh) and [`settings/config.yml`](https://github.com/nulib-oer/lantern/blob/main/settings/config.yml).
+
+The `output_formats` code block near the top of [`lantern.sh`](https://github.com/nulib-oer/lantern/blob/main/lantern.sh) is a function that calls other functions in the script. Each function represents an output format. By default, only the `html` output format is enabled, while the other output formats are commented out with the hash symbol `#` at the beginning of the line. Remove the hash character `#` to generate more output formats for your project.
+
+```sh
+output_formats() {
+    html
+    #pdf
+    #epub
+    #docx
+}
+
+```
+
+The [`settings/config.yml`](https://github.com/nulib-oer/lantern/blob/main/settings/config.yml) controls the download buttons that will appear on the website for users to access non-HTML versions of your project. Each button requires a `label`, to represent the format, and a `link`, to represent the specific file users will download. You can edit the following YAML block in [`settings/config.yml`](https://github.com/nulib-oer/lantern/blob/main/settings/config.yml):  
+
+```yaml
+#download: # full-text outputs
+#  - label: PDF
+#    link: text.pdf
+#  - label: EPUB
+#    link: text.epub
+#  - label: DOCX
+#    link: text.docx
+#  - label: LaTeX
+#    link: text.tex
+#  - label: Markdown
+#    link: text.md
+#  - label: OAI-PMH
+#    link: text.xml
+#  - label: Source
+#    link: https://github.com/USERNAME/REPOSITORY-NAME
+```
+
+Each line begins with a hash symbol `#`. First, delete the `#` character before `download`, then delete the `#` character before each line you want to enable. For example, if you wanted your project website to have download buttons for PDF and EPUB versions, your YAML block will look like this:
+
+```yaml
+download: # full-text outputs
+  - label: PDF
+    link: text.pdf
+  - label: EPUB
+    link: text.epub
+```
+
+Make sure that the filename for the output format matches the `output_filename` setting in [`lantern.sh`](https://github.com/nulib-oer/lantern/blob/main/lantern.sh). The default filename is `text`.
 
 ## Publication Settings
 
