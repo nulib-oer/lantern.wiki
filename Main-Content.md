@@ -237,7 +237,7 @@ Visual Studio Code can be enhanced with the [Markdown+Math](https://marketplace.
 
 ## Boxes
 
-You can draw special attention to content by placing it within a box. This can be helpful to call out a main point within the text. First, start a new line with three colons (`:::`), then write the word `box` then close the line with three more colons (`:::`). Everything below this line in the file will be wrapped in a box. You can close the box with a new line containing three colons(`:::`). You can fill the box with any markdown elements you want (e.g. paragraphs, lists, links, images, etc.).
+You can draw special attention to content by placing it within a box. This can be helpful to call out a main point within the text. First, start a new line that contains the word `box` wrapped between two sets of three colons (`:::`). Everything below this line in the file will be wrapped in a box. You can close the box with a new line containing three colons(`:::`). You can fill the box with any markdown elements you want (e.g. paragraphs, lists, links, images, etc.).
 
 ```
 ::: box :::
@@ -249,14 +249,7 @@ Boxes are useful for drawing attention to a main point.
 
 ## Exercises
 
-Exercises contain questions and solutions. The syntax for formatting an exercise is similar to boxes, but separates the question text from the solution text. 
-
-- Start a new line with three colons (`:::`)
-- type a period (`.`) followed immediately by the word `question`
-- Place the question text within the quotation marks of this line: `text="Your question"`
-- close the line with three more colons (`:::`).
-- Everything that follows will be considered the solution
-- close the solution with three more colons (`:::`)
+Exercises contain questions and solutions. The syntax for formatting an exercise is similar to boxes, but separates the question text from the solution text. To begin an exercise, start a new line that wraps the following text within two sets of three colons(`:::`): `{.question text=""}`. Place the text of your question within the quotation marks. Everything that follows the second set of three colons (`:::`) will be the solution of the exercise.
 
 ```
 ::: {.question text="Write the question here."} :::
