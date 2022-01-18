@@ -16,7 +16,7 @@ Lantern provides `references.bib` file for you to add your textbook's bibliograp
 | CSL JSON | `.json` |
 | CSL YAML | `.yaml` |
 
-The easiest way to format a citation for machine-readability is to search for the item in [Google Scholar](https://scholar.google.com/), click on the citation button, then select the `BibTeX` option. This will render the `BibTeX` citation in your web browser for you to copy and paste into `references.bib` file. 
+The easiest way to format a citation for machine-readability is to search for the item in [Google Scholar](https://scholar.google.com/), click on the `Cite` button, then select the `BibTeX` option. This will render the `BibTeX` citation in your web browser for you to copy and paste directly into the `references.bib` file. 
 
 Here's an example of a `BibTeX` citation:
 
