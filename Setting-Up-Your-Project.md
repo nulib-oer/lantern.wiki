@@ -43,7 +43,7 @@ There are two ways to edit files on GitHub using the web interface. Both of thes
 
 ![Edit File Button on GitHub](https://user-images.githubusercontent.com/24395592/148437053-dc32144a-ccc6-4510-832e-c98350114898.png)
 
-2. Use [GitHub's built-in Visual Studio Code](https://github.com/github/dev) text editor by press the `.` key:
+2. Use [GitHub's built-in Visual Studio Code](https://github.com/github/dev) text editor by press the `.` key from your repository's homepage:
 
 ![Open VS Studio in the Browser on any GitHub repository](https://user-images.githubusercontent.com/856858/130119109-4769f2d7-9027-4bc4-a38c-10f297499e8f.gif)
 
@@ -86,6 +86,14 @@ In a minute or two, your project's website will be available at the URL provided
 
 ## Updating Your Project
 
+There is a subtle difference between "saving" a change and "committing" a change. A "commit" is a snapshot of your **project** the represents a _version_ of it in it's history. Text editors provide a way to save changes to a file; Git provides a way to commit changes to your project's history.
+
 Each update to your project files represents a _commit_. A commit is a snapshot of a repository. Each commit is an opportunity to briefly log the purpose of your changes to the repository, which is helpful for keeping track of the project's development. Whenever you commit a change to any of the files in your project's repository, GitHub will run the Lantern script to automatically regenerate your publication's output formats and update your website. 
 
 > If you accidentally make an error in your code, you will receive a message from GitHub to your email address informing you of the error. It's nothing to worry about; it happens all the time! If the error is something you can't resolve on your own, or you have questions, [let us know by making a post in the Discussion forum](https://github.com/nulib-oer/lantern/discussions).
+
+### Commits using GitHub Web Interface
+
+You can make a commit on your project by editing a file and filling out the form at the bottom of the editor: 
+
+![image](https://user-images.githubusercontent.com/24395592/151009347-2fcb349a-2dac-40aa-9bbf-07bea722e8f0.png)
