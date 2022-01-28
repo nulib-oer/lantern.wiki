@@ -36,6 +36,18 @@ You can define your own metadata by editing `metadata.yml` and the relevant temp
 
 ## Copyright and Licensing
 
+```
+copyright:
+  holder: person or entity; default is the authors
+  statement: In Copyright 
+  statement-uri: http://rightsstatements.org/vocab/InC/1.0/
+  license: Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0) 
+  license-uri: https://creativecommons.org/licenses/by-nc/4.0/
+  attribution: |
+    [Insert preferred citation]
+  exceptions:    
+    -
+```
 > Note: the subfields for both `copyright` and `publisher` need to be indented. 
 
 - `copyright`: Contains several subfields to describe the book's copyright and licensing status:
