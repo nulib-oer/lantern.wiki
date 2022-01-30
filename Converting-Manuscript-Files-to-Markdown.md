@@ -2,28 +2,21 @@ Most OER authors are not writing their manuscripts in Markdown (yet!), so we'll 
 
 > If you haven't already, please read the "[Before Getting Started](https://github.com/nulib-oer/lantern/wiki/Before-Getting-Started)" section and make sure your manuscript files are in `.docx` or `.odt` format. 
 
-- Go to your project repository and open it using the online VS Code text editor: Press the `.` key on your keyboard.
-- Hover your cursor next to the repository name and click on the "New Folder" icon
+- Go to your repository home page and click on the folder called "original"
+- In the "Add files" drop-down menu, select "Upload files"
 
-![image](https://user-images.githubusercontent.com/24395592/148443149-b35e76f4-f02f-40a3-a0b0-8fce2d017163.png)
-
-- Create a new folder in your repository called "manuscript" (all lowercase letters)
-- Right-click on the new folder, and select "Upload..."
-
-![image](https://user-images.githubusercontent.com/24395592/148443738-3f7614b2-39a3-4d30-acfe-3e5183ac8359.png)
+![Screenshot of the upload files option in the GitHub web interface](https://user-images.githubusercontent.com/24395592/151713153-e6e07215-7870-4806-894e-2e15cff49b7a.png)
 
 - Upload one or more of the `.docx` or `.odt` manuscript files
 
 _To save these files to your repository, we will need to create a commit._
 
-![image](https://user-images.githubusercontent.com/24395592/148444094-f5631131-995f-47ba-9aa9-ccc695cd8caf.png)
+- Near the bottom of the page, there is a form you can fill out to create a commit.
 
-- In the sidebar, click on the "Source Control" icon
-- Enter a brief message in the text bar that describes your change: "Adding manuscript files"
-- Click on the check-mark icon to commit the change 
+![image](https://user-images.githubusercontent.com/24395592/151713208-eb0af7e4-26da-411a-8930-384288c059f2.png)
 
-You can toggle back to your files and folders view by clicking on the Explorer icon in the sidebar.
+- Click on the green "Commit changes" button
 
-![image](https://user-images.githubusercontent.com/24395592/148444620-425a9213-74c7-4e32-b2c1-5a33d290994b.png)
+> Every commit requires a _commit message_, which is note to your self and your collaborators explaining the reason for the commit. GitHub automatically fills this message with "Add files via upload" but you can change this to be more descriptive.
 
 By committing manuscript files to your repository, GitHub will run a script that converts them to markdown files and adds them to the `text/` directory. The action takes a minute or two to complete. You can now edit any of these files to make sure they are formatted correctly. 
