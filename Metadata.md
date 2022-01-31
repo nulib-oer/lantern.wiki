@@ -16,7 +16,7 @@ You can define your own metadata by editing `metadata.yml` and the relevant temp
 
 - `contributor` (optional): Any contributors to the work, such as editors or research assistants. Write each entry as a list item: on a new line, indented, beginning with a hyphen (`-`).
 
-- `publication-year`: The year the book was published: `YYYY`
+- `date`: The year the book was published: `YYYY`
 
 - `doi` (optional): A Digital Object Identifier for the book formatted as a number, not as a URL. The templates will use this number to generate a URL for the DOI.
 
