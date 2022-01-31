@@ -12,7 +12,29 @@ You can define your own metadata by editing `metadata.yml` and the relevant temp
 
 - `subtitle`: the subtitle of your work.
 
-- `author`: The author or authors of the work. This field can contain one or more authors. Each author must have a `name`, but the `affiliation` is optional. Begin each author entry on a new line, indented, and beginning with a hyphen (`-`) before the `name` attribute.
+- `author`: The author or authors of the work. This field can contain one or more authors. Each author must have a `name`, but the `affiliation` and `bio` fields are optional. Begin each author entry on a new line, indented, and beginning with a hyphen (`-`) before the `name` attribute.
+
+```yaml
+author:
+  - name: Chris Diaz
+    affiliation: Northwestern University
+    bio: |
+      Chris Diaz is the Digital Publishing Librarian at Northwestern University. 
+  - name: Lauren McKeen McDonald
+    affiliation: Northwestern University
+    bio: |
+      Lauren McKeen McDonald is the Open Education Librarian at Northwestern University. 
+```
+
+- `description`: One or more paragraphs that introduce the book to potential readers. Format this field as a literal block, where the key is followed by a space and a pipe character (`|`), and the value is on a new line, indented. Spaces between paragraphs will be preserved in the output. Example:
+
+```yaml
+description: |
+  This textbook begins with an introduction to theory and concept building, moves to an explanation of causal inference (how do we 'know' whether 
+  something is causal?), and then provides a quick introduction to data and hypothesis testing. Following that, each chapter is devoted to a particular 
+  research method used within political science: surveys, experiments, large N, small n, game theory, social network analysis, and machine learning. 
+  Each chapter follows a similar format and layout to help introduce the method, its advantages, disadvantages, and different applications.
+```
 
 - `contributor` (optional): Any contributors to the work, such as editors or research assistants. Write each entry as a list item: on a new line, indented, beginning with a hyphen (`-`).
 
@@ -30,13 +52,11 @@ You can define your own metadata by editing `metadata.yml` and the relevant temp
 
 - `subjects`: Any subject areas covered by the books contents, such as the academic discplines that may be interested in using the book for a course. Write each entry as a list item: on a new line, indented, beginning with a hyphen (`-`).
 
-- `description`: One or more paragraphs that introduce the book to potential readers. Format this field as a literal block, where the key is followed by a space and a pipe character (`|`), and the value is on a new line, indented. Spaces between paragraphs will be preserved in the output.
-
 - `lang`: The primary language used within the book. This field sets the language code in the HTML and EPUB output formats to assist web browsers and screen readers. Default is `en-us`.
 
 ## Copyright and Licensing
 
-```
+```yaml
 copyright:
   holder: person or entity; default is the authors
   statement: In Copyright 
