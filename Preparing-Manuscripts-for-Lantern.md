@@ -1,4 +1,4 @@
-Lantern uses Markdown (`.md`) to format and structure the text content of OER projects. Since most authors use word processing software, Lantern provides a method to convert your manuscript files from Microsoft Word (`.docx`)/ Google Doc (`.odt`) formats to Markdown automatically. But first, you'll need to apply a few style conventions to the manuscript files. Of course, you can skip this step if you already have markdown files ready to go.  
+Lantern uses Markdown (`.md`) to format and structure the text content of OER projects. Since most authors use word processing software, Lantern provides a method to convert your manuscript files from Microsoft Word (`.docx`)/ Google Doc (`.odt`) formats to Markdown automatically. But first, you'll need to apply a few style conventions to the original files. You can skip this step if you have markdown files ready to go.  
 
 ## Things You Need
 
@@ -12,7 +12,7 @@ Each chapter of your project needs to be it's own separate file. To make things 
 
 | Naming Convention              | Example                  |
 |--------------------------------|--------------------------|
-| `[number]-[chapter-name].docx` | `010-first-chapter.docx` |
+| `[number]-[chapter-name].docx` | `010-introduction.docx` |
 
 Lantern's conversion process between `.docx` and `.md` will retain the file names and, ultimately, the chapter order. We recommend padding your chapter numbers with a trailing `0` so that you have some flexibility with inserting new chapters at a later stage without renaming all of the files. 
 
