@@ -12,7 +12,7 @@ Lantern is provided as a free GitHub template repository with all of the process
 - [Pandoc-crossref](https://lierdakil.github.io/pandoc-crossref/): a pandoc filter for numbering figures, equations, tables and cross-references to them.
 - A [LaTeX distribution](https://www.latex-project.org/get/#tex-distributions): for LaTeX/PDF typesetting and generation (we like [TinyTeX](https://yihui.org/tinytex/))
 
-## Get the Template
+### Get the Template
 
 - Download a copy of the [template repository](https://github.com/nulib-oer/lantern) via `git clone` or as a `.zip` archive.
 - Open the repository folder in your terminal
@@ -23,7 +23,7 @@ Lantern is provided as a free GitHub template repository with all of the process
 
 If everything seems to work, you can delete or edit any of the files in the `text` directory. 
 
-## Adding your Content
+### Adding your Content
 
 Your new repository comes with a few files and folders you'll be using to add and edit your manuscript content. All of these files and folders are contained in the `source` directory. These are the **only** files and folders you will need to edit to use Lantern for your textbook project.
 
@@ -33,11 +33,9 @@ Your new repository comes with a few files and folders you'll be using to add an
 
 ## Build Commands
 
-- `bash lantern.sh preprocess`: converts `.docx`, `.odt`, and `.tex` files found in the `preprocess` directory to markdown format and places them in the `text` directory. You will need to create the `preproces` folder and add files to it before using this command.
+- `bash lantern.sh convert_to_markdown`: converts `.docx`, `.odt`, and `.tex` files found in the `preprocess` directory to markdown format and places them in the `text` directory. You will need to create the `preproces` folder and add files to it before using this command.
 
-- `bash lantern.sh pdf`: Creates a PDF and `.tex` file for the textbook with the [LaTeX](https://www.latex-project.org/) typesetting system.
-
-- `bash lantern.sh pdf_context`: Creates a PDF of the textbook using the [ConTeXt](https://wiki.contextgarden.net/Main_Page) typesetting system. _Note: numbering figures, equations, tables and cross-references to them is not available in this format._
+- `bash lantern.sh pdf`: Creates a PDF with Pandoc and [PagedJS](https://pagedjs.org/)
 
 - `bash lantern.sh html`: Creates the web version of the textbook (an `index.html` file for your textbook homepage and `.html` files for each chapter).
 
@@ -49,7 +47,7 @@ Your new repository comes with a few files and folders you'll be using to add an
 
 - `bash lantern.sh markdown`: Creates a markdown file (`.md`) for your textbook. 
 
-- `bash lantern.sh`: Does all of the above.
+- `bash lantern.sh`: Builds the HTML output, but you can change add more output formats by editing [the output_format function](https://github.com/nulib-oer/lantern/blob/e6e2f0b9af7fb17c12d7fc66f8a35f7b5a24145c/lantern.sh#L11) in `lantern.sh`. Just remove the `#` before `pdf`, `epub`, `docx`, etc.
 
 - `bash lantern.sh server`: Can be used for developing the web version of the textbook locally. It requires Python 3.x for using the `http.server` module. The development version of the textbook will be available at http://localhost:8000
 
@@ -62,15 +60,46 @@ Your new repository comes with a few files and folders you'll be using to add an
 These instructions will help you get started with Lantern quickly. These instructions assume no prior experience with command line programs.
 
 - Download and install [Visual Studio Code](https://code.visualstudio.com/)
-- Download and install [Scoop](https://scoop.sh/), a command-line installer for Windows. Open PowerShell on your computer (Press the Windows key, search for "PowerShell", then select the **Windows PowerShell** app) and run this command in the window: `iwr -useb get.scoop.sh | iex`. Please refer to the [Scoop](https://scoop.sh) website for more information.
+- Download and install [Scoop](https://scoop.sh/), a command-line installer for Windows. 
+
+Open PowerShell on your computer (Press the Windows key, search for "PowerShell", then select the **Windows PowerShell** app) and run this command in the window: 
+
+```
+iwr -useb get.scoop.sh | iex`
+```
+Please refer to the [Scoop](https://scoop.sh) website for more information.
 
 Once you have Scoop, you can install the rest of Lantern's required software by running these commands in PowerShell:
 
-- `scoop install git`: Installs [Git](https://git-scm.com/) and [Git Bash](https://gitforwindows.org/)
-- `scoop install pandoc`: Installs [Pandoc](https://pandoc.org)
-- `scoop install pandoc-crossref`: Installs [pandoc-crossref](https://lierdakil.github.io/pandoc-crossref/)
-- `scoop install nodejs-lts`: Installs the Long-Term Support version of NodeJS (16.14.0) and `npm`, the NodeJS Package Manager
-- `npm install -g pagedjs-cli pagedjs`: Installs the command-line version of [PagedJS](https://pagedjs.org/documentation/2-getting-started-with-paged.js/#command-line-version).
+_Install [Git](https://git-scm.com/) and [Git Bash](https://gitforwindows.org/)_
+
+```
+scoop install git
+```
+
+_Install [Pandoc](https://pandoc.org)_
+
+```
+scoop install pandoc
+```
+
+_Install [pandoc-crossref](https://lierdakil.github.io/pandoc-crossref/)_
+
+```
+scoop install pandoc-crossref
+``` 
+
+_Install the Long-Term Support version of NodeJS (16.14.0) and `npm`, the NodeJS Package Manager_
+
+```
+scoop install nodejs-lts
+```
+
+_Install the command-line version of [PagedJS](https://pagedjs.org/documentation/2-getting-started-with-paged.js/#command-line-version)_
+ 
+```
+npm install -g pagedjs-cli pagedjs
+``` 
 
 > PDFs are generated by Lantern using PagedJS, which transforms HTML documents to PDF. Lantern provides HTML templates and configurations for styling PDF using this method. If you prefer to typeset your PDFs with LaTeX, you will need a LaTeX distribution on your computer. We recommend [TinyTex](https://yihui.org/tinytex/). You can install TinyTeX with Scoop by running this command: `scoop install tinytex`
 
@@ -78,16 +107,50 @@ You can now close your PowerShell window. From now on, Lantern will need the Git
 
 ### Example Project Set-up
 
-Open Git Bash and follow these steps: 
+_Open Git Bash. You will be in your user's "home" directory. You can view the path to your current directory:_
 
-- When you open Git Bash, you will be in your user's "home" directory. You can view the path to your current directory: `pwd` 
-- To change directories into your "Documents" folder, run: `cd Documents`
-- Let's make a new directory for your lantern projects: `mkdir lantern-projects`
-- Now let's move into that directory: `cd lantern-projects`
-- Suppose you want to start a new project about statistics. Let's use the Lantern template repository on GitHub to create a new folder on our computer for our statistics OER project (replace "statistics" in the following command with whatever project name you want): `git clone https://github.com/nulib-oer/lantern.git statistics`
-- Now, let's move into the new project directory: `cd statistics`
-- View the contents of this folder: `ls`
-- To build the sample HTML output, run: `bash lantern.sh`
-- The output HTML files of the project will be in the `public` folder. 
+```
+pwd
+``` 
+_To change directories into your "Documents" folder, run:_
 
-You can now open this folder with Visual Studio Code to edit the files and add your content.
+```
+cd Documents
+```
+
+_Let's make a new directory for your lantern projects:_
+
+```
+mkdir lantern-projects
+```
+
+_Now let's move into that directory:_
+
+```
+cd lantern-projects
+```
+
+_Suppose you want to start a new project about statistics. Let's use the Lantern template repository on GitHub to create a new folder on our computer for our statistics OER project (replace "statistics" in the following command with whatever project name you want):_
+
+```
+git clone https://github.com/nulib-oer/lantern.git statistics
+```
+
+_Now, let's move into the new project directory:_
+
+```
+cd statistics
+```
+_View the contents of this folder:_
+
+```
+ls
+```
+
+_To build the sample HTML output, run:_
+
+```
+bash lantern.sh
+```
+
+The output HTML files of the project will be in the `public` folder. You can now open this folder with Visual Studio Code to edit the files and add your content.
