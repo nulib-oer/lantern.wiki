@@ -130,16 +130,16 @@ _Now let's move into that directory:_
 cd lantern-projects
 ```
 
-_Suppose you want to start a new project about statistics. Let's use the Lantern template repository on GitHub to create a new folder on our computer for our statistics OER project (replace "statistics" in the following command with whatever project name you want):_
+_Suppose you want to start a new project about statistics. Let's use the Lantern template repository on GitHub to create a new folder on our computer for our your project (replace "my-project" in the following command with whatever project name you want):_
 
 ```
-git clone https://github.com/nulib-oer/lantern.git statistics
+git clone https://github.com/nulib-oer/lantern.git my-project
 ```
 
 _Now, let's move into the new project directory:_
 
 ```
-cd statistics
+cd my-project
 ```
 _View the contents of this folder:_
 
