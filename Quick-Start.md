@@ -29,11 +29,11 @@ Your new repository comes with a few files and folders you'll be using to add an
 
 - `text/`: This folder contains the textbook chapter files
 
-- `preprocess/`: If you add `.docx`, `.odt`, or `.tex` files to this folder, you can run `bash lantern.sh preprocess` to automatically convert these files to Markdown and add them to the `text/` folder
+- `original/`: If you add `.docx`, `.odt`, or `.tex` files to this folder, you can run `bash lantern.sh convert_to_markdown` to automatically convert these files to Markdown and add them to the `text/` folder
 
 ## Build Commands
 
-- `bash lantern.sh convert_to_markdown`: converts `.docx`, `.odt`, and `.tex` files found in the `preprocess` directory to markdown format and places them in the `text` directory. You will need to create the `preproces` folder and add files to it before using this command.
+- `bash lantern.sh convert_to_markdown`: converts `.docx`, `.odt`, and `.tex` files found in the `original` directory to markdown format and places them in the `text` directory. You will need to create the `preproces` folder and add files to it before using this command.
 
 - `bash lantern.sh pdf`: Creates a PDF with Pandoc and [PagedJS](https://pagedjs.org/)
 
@@ -65,7 +65,7 @@ These instructions will help you get started with Lantern quickly. These instruc
 Open PowerShell on your computer (Press the Windows key, search for "PowerShell", then select the **Windows PowerShell** app) and run this command in the window: 
 
 ```
-iwr -useb get.scoop.sh | iex`
+iwr -useb get.scoop.sh | iex
 ```
 Please refer to the [Scoop](https://scoop.sh) website for more information.
 
