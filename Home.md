@@ -1,16 +1,18 @@
-Welcome to the Lantern documentation wiki. Lantern is a toolkit and template for using [Pandoc](https://pandoc.org) to make [OER](https://en.wikipedia.org/wiki/Open_educational_resources) textbooks. Lantern applies [minimal computing](https://go-dh.github.io/mincomp/about/) techniques to [OER](https://en.wikipedia.org/wiki/Open_educational_resources) publishing.
+Lantern is an application of [minimal computing](https://go-dh.github.io/mincomp/about/) principles to [OER](https://en.wikipedia.org/wiki/Open_educational_resources) publishing.
 
 > "[Minimal computing](https://go-dh.github.io/mincomp/about/)" is a theoretical framework that places constraints on hardware and software choices in order to prioritize the longevity of digital texts, the prevention of third-party vendor reliance, the mitigation of technological obsolescence, and the maintenance of systems. Lantern applies this framework to the production of OER.
 
-**No prior coding experience is required to begin publishing OER with Lantern.** This toolkit provides all of the necessary instructions, templates, and scripts to begin publishing and sharing OER.
+**No prior coding experience is required to begin publishing OER with Lantern.** 
 
-## Features
+## Values
 
-- **Free:** Lantern uses open source software and free-of-charge web services for processing, building, deploying, and hosting open textbooks. 
+- **Free:** Lantern uses open source software and free-of-charge web services for processing, building, deploying, and hosting OER. 
 
-- **Portable:** Lantern emphasizes the use of plain text file formats that can run on any machine or web host. No databases or servers are required. 
+- **Portable:** Lantern emphasizes the use of plain text file formats that can run on any machine or web host. No databases or server-side applications are required. 
 
-- **Multi-format:** Lantern teaches semantic markup technologies for producing Markdown, HTML, PDF, EPUB, DOCX, and LaTeX editions of open textbooks. 
+- **Multi-format:** Lantern uses semantic markup technologies for producing Markdown, HTML, PDF, EPUB, and DOCX documents. 
+
+- **Autonomy**: Lantern teaches fundamental document organization, formatting, and production skills in order to decrease reliance on monolithic software solutions and platforms.
 
 ## Overview 
 
