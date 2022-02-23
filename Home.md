@@ -67,7 +67,7 @@ keywords:
 
 Lantern includes a `metadata.yml` file that is used to store all the bibliographic data for your OER publication.
 
-## Tutorial: Set Up Your Project
+## Tutorial: Set Up Your Project on GitHub
 
 This tutorial will setup a Lantern project for you, but you will need to refer to the other pages in this wiki to complete a full OER project from manuscript to publication. For now, this will walk you through the steps of copying the template to your GitHub account in order to create an online workspace for your project. _If you're new to GitHub, we recommend [this video](https://youtu.be/YPo1nlT2XMg) that introduces the interface and key concepts._
 

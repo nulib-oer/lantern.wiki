@@ -70,11 +70,15 @@ The [`settings/config.yml`](https://github.com/nulib-oer/lantern/blob/main/setti
 
 ## LaTeX settings
 
-_Lantern generates PDFs using LaTeX by default._
+> Note: Lantern generates PDFs using [PagedJS](https://pagedjs.org/), which creates a PDF from HTML markup. 
+
+_Lantern provides a [template](https://github.com/nulib-oer/lantern/blob/main/templates/lantern.latex.tex) for using [LaTeX](https://www.latex-project.org/) for generating PDFs, but this template is not enabled by default._
 
 - `paper:` These settings will help you define the paper size for the generated PDF file. If using a print-on-demand service, modify these settings according to their specifications for interior PDF files.
 
 ## ConTeXt settings
+
+> Note: Lantern generates PDFs using [PagedJS](), which creates a PDF from HTML markup. 
 
 _Lantern provides a [template](https://github.com/nulib-oer/lantern/blob/main/templates/lantern.context.tex) for using [ConTeXt](https://wiki.contextgarden.net/Main_Page) for generating PDFs, but this template is not enabled by default._
 
@@ -100,9 +104,6 @@ Lantern uses [Pandoc's Default Files](https://pandoc.org/MANUAL.html#default-fil
 - [`settings/epub.yml`](https://github.com/nulib-oer/lantern/blob/main/settings/epub.yml)
 - [`settings/docx.yml`](https://github.com/nulib-oer/lantern/blob/main/settings/docx.yml)
 - [`settings/context.yml`](https://github.com/nulib-oer/lantern/blob/main/settings/context.yml)
-
-## Build Commands
-
 
 ## Build Commands
 
