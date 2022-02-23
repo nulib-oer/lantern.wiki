@@ -1,8 +1,12 @@
-Lantern applies _[minimal computing](https://go-dh.github.io/mincomp/about/)_ to OER publishing practices. Our goal is to minimize the technical infrastrcture requirements for digital publishing while maximizing user control over the form, content, and distribution of OER texts.
+Lantern applies **[minimal computing](https://go-dh.github.io/mincomp/about/)** techniques to OER publishing practices. We believe that sustainable digital publishing requires minimal technology stacks. 
+
+> "Minimal technology stacks" refers to the intentional constraints around the technology components required for a computing process.  
+
+Our goal is to minimize the tecnical footprint for digital publishing while maximizing control over the form, content, and distribution of OER texts. 
 
 ## Background 
 
-Lantern uses **Markdown** and **YAML** as the source file formats for an OER project. These are non-proprietary _plain text_ file formats. They can be opened and edited using any text editor on any operating system (On Windows, the default editor is [Notepad](https://www.microsoft.com/en-us/p/windows-notepad/9msmlrh6lzf3?activetab=pivot:overviewtab); on macOS, the default editor is [TextEdit](https://support.apple.com/guide/textedit/welcome/mac)). They can also be versioned with [Git](https://git-scm.com/), allowing us to track and log the full history of a project's evolution over time.
+Lantern uses **Markdown** and **YAML** as the source file formats for an OER project. These are non-proprietary _plain text_ file formats. They can be opened and edited using any text editor on any operating system (on Windows, the default editor is [Notepad](https://www.microsoft.com/en-us/p/windows-notepad/9msmlrh6lzf3?activetab=pivot:overviewtab); on macOS, the default editor is [TextEdit](https://support.apple.com/guide/textedit/welcome/mac)). They can also be versioned with [Git](https://git-scm.com/), allowing us to track and log the full history of a project's evolution over time.
 
 ### Markdown
 
@@ -32,20 +36,20 @@ More content, but in list form:
 - list item
 ```
 
+Markdown is useful for digital publishers and preservationists because it is human-readable in its raw form and machine-readable for converting to HTML and dozens of other markup formats. 
+
 > "Plain text files have many advantages over other formats. For one, they are readable on virtually all devices. They have also withstood the test of time better than other file types – if you’ve ever tried to open a document saved in a legacy word processor format, you’ll be familiar with the compatibility challenges involved." - Sarah Simpkin, "[Getting Started with Markdown](https://programminghistorian.org/en/lessons/getting-started-with-markdown)"
 
-Visit the [Markdown Guide](https://www.markdownguide.org/) to view [examples of Markdown's basic syntax](https://www.markdownguide.org/basic-syntax/).
+Visit the [Markdown Guide](https://www.markdownguide.org/) to view [examples of Markdown's basic syntax](https://www.markdownguide.org/basic-syntax/) or [skip ahead to Lantern's use of Markdown for content](https://github.com/nulib-oer/lantern/wiki/Formatting-Main-Content-with-Markdown).
 
 ### YAML
 
-Lantern stores metadata about the project in a [YAML](https://en.wikipedia.org/wiki/YAML) file. YAML is a data serialization language, like [JSON](https://en.wikipedia.org/wiki/JSON) or [XML](https://en.wikipedia.org/wiki/XML). If this is your first time encountering YAML, we recommend watching [this short video](https://youtu.be/cdLNKUoMc6c).
+Lantern stores bibliographic metadata in a [YAML](https://en.wikipedia.org/wiki/YAML) file. YAML is a data serialization language, like [JSON](https://en.wikipedia.org/wiki/JSON) or [XML](https://en.wikipedia.org/wiki/XML). If this is your first time encountering YAML, we recommend watching [this short video](https://youtu.be/cdLNKUoMc6c). YAML's syntax is organized in [key-value pairs](https://en.wikipedia.org/wiki/Name%E2%80%93value_pair): 
 
-YAML's syntax is organized in key-value pairs: 
+- the **key** defines the metadata field used by the templates
+- the **value** captures the information specific to your project
 
-- the **key** defines the metadata field used by the output templates
-- the **value** captures the information about your project
-
-For example:
+Here's an example of YAML syntax:
 
 ```yaml
 title: Lantern
@@ -61,18 +65,11 @@ keywords:
     - digital publishing
 ```
 
-The key must **always** be followed by a colon and a space. There are a number of rules that help with writing valid YAML, such as rules for indentations and spaces. Here are a few: 
+Lantern includes a `metadata.yml` file that is used to store all the bibliographic data for your OER publication.
 
-- YAML keys should use all lowercase letters
-- If the name of the key involves more than one word, the words should be separated by hyphens (i.e. with kebab-case, such as `reference-section-title`)
-- Two key value-pairs **cannot** be in the same line. 
-- If a key holds multiple values, each value must appear in a new line, intended, and preceded by a dash and a space. 
+## Tutorial: Set Up Your Project
 
-Lantern includes a `metadata.yml` file that is used to store all the bibliographic data for your OER publications.
-
-## Set Up Your Project
-
-This tutorial will walk you through the steps of copying the template to your GitHub account in order to create an online workspace for your project. _If you're new to GitHub, we recommend [this video](https://youtu.be/YPo1nlT2XMg) that introduces the interface and key concepts._
+This tutorial will setup a Lantern project for you, but you will need to refer to the other pages in this wiki to complete a full OER project from manuscript to publication. For now, this will walk you through the steps of copying the template to your GitHub account in order to create an online workspace for your project. _If you're new to GitHub, we recommend [this video](https://youtu.be/YPo1nlT2XMg) that introduces the interface and key concepts._
 
 - Create a [GitHub](https://github.com) account. Login to your account
 - Visit [https://github.com/nulib-oer/lantern](https://github.com/nulib-oer/lantern)
@@ -99,7 +96,7 @@ Your new repository comes with a few files and folders you'll be using to add an
 
 #### Folders
 
-- `original/`: Keep your original `.docx`, `.odt`, or `.tex` files in this folder. Lantern will automatically convert these files to Markdown and add them to the `text/` folder for you
+- `original/`: Keep your original `.docx`, `.odt`, or `.tex` files in this folder. Lantern will automatically convert these files to Markdown and add them to the `text/` folder for you.
 - `text/`: Store your project's content files in Markdown format, such as chapter files. Every `.md` file in this folder will be included in your publication. You can create a subdirectory called "drafts" to store `.md` files that will **not** be included in the publication.
 - `templates/`: Contains template files for each publication format. You can edit these files if you want to change, for example, the markup used for the HTML outputs.
 - `settings/`: Contains [Pandoc Default settings](https://pandoc.org/MANUAL.html#default-files) and options for specifying how Pandoc should handle the input and output files, including things like PDF page settings and default labels (e.g. "Contents").
@@ -168,3 +165,5 @@ Each update to your project files represents a _commit_. A commit is a snapshot 
 You can make a commit on your project by editing a file and filling out the form at the bottom of the editor: 
 
 ![Screenshot of Commit Changes Web Form](https://user-images.githubusercontent.com/24395592/151009347-2fcb349a-2dac-40aa-9bbf-07bea722e8f0.png)
+
+**CONGRATS! You now have your own Lantern project. In the next section, you will learn how to prepare manuscript files in word processing format (`.docx`) for conversion to markdown (`.md`).**
