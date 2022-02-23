@@ -1,6 +1,6 @@
-Lantern uses Markdown (`.md`) to format and structure the text content of OER projects. Since most authors use word processing software, Lantern provides a method to convert your manuscript files from Microsoft Word (`.docx`)/ Google Doc (`.odt`) formats to Markdown automatically. But first, you'll need to apply a few style conventions to the original files. You can skip this step if you have markdown files ready to go.  
+Most OER authors are not writing their manuscripts in Markdown (yet!), so we'll need to convert from more common file formats. This page explains Lantern's workflow that will help you convert raw manuscript files from `.docx` or `.odt` to Markdown (`.md`) automatically. But first, you'll need to apply a few style conventions to the original files. You can skip this step if you have markdown files ready to go.  
 
-## Things You Need
+## Prerequisites
 
 1. A manuscript in `.docx` or `.odt` format. This can be an actual OER in development, or test chapters for the purpose of these instructions. If you need chapters to practice with, visit [our Google drive](https://drive.google.com/drive/folders/1Fl__DhDXDFyoPmwX0CHpfj10qhOY3t0k?usp=sharing) for example documents. 
 
@@ -8,17 +8,40 @@ Lantern uses Markdown (`.md`) to format and structure the text content of OER pr
 
 ## File Naming and Organization
 
-Each chapter of your project needs to be it's own separate file. To make things easier, we recommend separating each chapter as Microsoft Word files using the following naming convention:
+You can use any word processing software for this step. The goal is to apply certain conventions to your original files in order to make managing edits and production easier in the later stages of development. 
+
+We recommend you organize each chapter or section of your project in it's own separate file. This is not required but can be very helpful in book-length works. To make things easier, we recommend separating each chapter as files using the following naming convention:
 
 | Naming Convention              | Example                  |
 |--------------------------------|--------------------------|
-| `[number]-[chapter-name].docx` | `010-introduction.docx` |
+| `[number]-[chapter-name].docx` | `010-introduction.docx`  |
 
 Lantern's conversion process between `.docx` and `.md` will retain the file names and, ultimately, the chapter order. We recommend padding your chapter numbers with a trailing `0` so that you have some flexibility with inserting new chapters at a later stage without renaming all of the files. 
 
+- **Task:** Create a folder on your computer that contains all of your original manuscript files organized into separate files. 
+
+> This might involve taking a large `.docx` file and creating several new files by copying and pasting the content from chapters or sections. **Always keep a backup copy of the original manuscript file you got from the authors!**
+
+Your new folder should contain files that look something like this:
+
+```
+001-preface.docx
+010-introduction.docx
+020-theory.docx
+030-data.docx
+040-methods.docx
+050-discussions.docx
+060-large-samples.docx
+070-small-samples.docx
+080-computational-research.docx
+090-new-directions.docx
+100-conclusion.docx
+990-appendix.docx
+```
+
 ## Applying Styles
 
-Word processing formats like `.docx`, `.odt`, or `.rtf` are helpful to authors for writing their manuscripts, but can be problematic for digital production and archiving. Editors like Microsoft Word and Google Docs obscure the semantic elements of the document. Word processing formats like `.docx` risk becoming obsolete over time. 
+Word processing formats like `.docx`, `.odt`, or `.rtf` can be problematic for digital production and archiving. Editors like Microsoft Word and Google Docs obscure the semantic elements of the document. Word processing formats like `.docx` risk becoming obsolete over time. 
 
 For example, a Microsoft Word document might visually display a subheading using centered horizontal alignment and a bold typeface. While sighted people may be able to understand this as a heading, screen-readers wouldn't be able to distinguish it from any other paragraph in the document. Document markup identifies semantic elements explicitly through the use of tags. 
 
@@ -69,8 +92,34 @@ For now, you can use placeholder text within your Word document so you know wher
 [INSERT IMAGE: "(caption)" filname.jpg]
 ```
 
-## Additional Resources
-
--   [Microsoft Word Documentation on Styles](https://support.microsoft.com/en-us/office/apply-styles-f8b96097-4d25-4fac-8200-6139c8093109)
--   [Understanding Document Accessibility](https://pressbooks.library.ryerson.ca/docs/) by The
+>**Additional Resources:**
+>-   [Microsoft Word Documentation on Styles](https://support.microsoft.com/en-us/office/apply-styles-f8b96097-4d25-4fac-8200-6139c8093109)
+>-   [Understanding Document Accessibility](https://pressbooks.library.ryerson.ca/docs/) by The
     Chang School, Ryerson University
+
+## Converting to Markdown
+
+Lantern will convert your pre-formatted `.docx` files to Markdown. You will first need add your files to the `original/` folder in your Lantern project. At the end of this process, you will have new files ready in the `text/` folder. Your original files in the `original/` folder will remain intact. 
+
+- Go to your repository home page and click on the folder called "original"
+- In the "Add files" drop-down menu, select "Upload files"
+
+![Screenshot of the upload files option in the GitHub web interface](https://user-images.githubusercontent.com/24395592/151713153-e6e07215-7870-4806-894e-2e15cff49b7a.png)
+
+- Upload one or more of the `.docx` or `.odt` manuscript files from your computer
+
+_To save these files to your repository, we will need to create a commit._
+
+- Near the bottom of the page, there is a form you can fill out to create a commit.
+
+![Screenshot of commit changes form](https://user-images.githubusercontent.com/24395592/151713208-eb0af7e4-26da-411a-8930-384288c059f2.png)
+
+- Click on the green "Commit changes" button
+
+> Every commit requires a _commit message_, which is note to your self and your collaborators explaining the reason for the commit. GitHub automatically fills this message with "Add files via upload" but you can change this to be more descriptive.
+
+By committing manuscript files to your repository, GitHub will run a script that converts them to markdown files and adds them to the `text/` directory. The action takes a minute or two to complete. You can now edit any of these files to make sure they are formatted correctly. 
+
+> CAUTION: You really only want to do this **once**. If you update a file in the `original/` folder, the conversion process will run again, possibly overwriting markdown files in your `text/` folder.
+
+**CONGRATS! You now have markdown files ready for production formatting.**
