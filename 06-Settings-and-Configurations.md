@@ -107,7 +107,7 @@ Lantern uses [Pandoc's Default Files](https://pandoc.org/MANUAL.html#default-fil
 
 ## Build Commands
 
-- `bash lantern.sh convert_to_markdown`: converts `.docx`, `.odt`, and `.tex` files found in the `original` directory to markdown format and places them in the `text` directory. You will need to create the `preproces` folder and add files to it before using this command.
+- `bash lantern.sh convert`: converts `.docx`, `.odt`, and `.tex` files found in the `original` directory to markdown format and places them in the `text` directory. You will need to create the `preproces` folder and add files to it before using this command.
 
 - `bash lantern.sh pdf`: Creates a PDF with Pandoc and [PagedJS](https://pagedjs.org/)
 

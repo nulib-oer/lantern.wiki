@@ -70,7 +70,7 @@ Your new repository comes with a few files and folders you'll be using to add an
 
 - `text/`: This folder contains the textbook chapter files
 
-- `original/`: If you add `.docx`, `.odt`, or `.tex` files to this folder, you can run `bash lantern.sh convert_to_markdown` to automatically convert these files to Markdown and add them to the `text/` folder
+- `original/`: If you add `.docx`, `.odt`, or `.tex` files to this folder, you can run `bash lantern.sh convert` to automatically convert these files to Markdown and add them to the `text/` folder
 
 ### Download Your Project from GitHub
 
