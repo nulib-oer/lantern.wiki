@@ -166,4 +166,4 @@ You can make a commit on your project by editing a file and filling out the form
 
 ![Screenshot of Commit Changes Web Form](https://user-images.githubusercontent.com/24395592/151009347-2fcb349a-2dac-40aa-9bbf-07bea722e8f0.png)
 
-**CONGRATS! You now have your own Lantern project. In the next section, you will learn how to prepare manuscript files in word processing format (`.docx`) for conversion to markdown (`.md`).**
+**CONGRATS! You now have your own Lantern project. In the [next section](https://github.com/nulib-oer/lantern/wiki/Preparing-and-Converting-Original-Manuscripts-to-Markdown), you will learn how to prepare manuscript files in word processing format (`.docx`) for conversion to markdown (`.md`).**
