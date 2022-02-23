@@ -2,7 +2,7 @@ Lantern applies **[minimal computing](https://go-dh.github.io/mincomp/about/)** 
 
 > "Minimal technology stacks" refers to the intentional constraints around the technology components required for a computing process.  
 
-Our goal is to minimize the tecnical footprint for digital publishing while maximizing control over the form, content, and distribution of OER texts. 
+Our goal is to minimize the technical footprint for digital publishing while maximizing control over the form, content, and distribution of OER texts. 
 
 ## Background 
 
@@ -128,7 +128,7 @@ And select "Go to Repository"
 Your final project will need bibliographic metadata in order to be indexed by search engines and library catalogs. Lantern stores metadata about the OER in a YAML file (`metadata.yml`). The information stored in the YAML file will be used to fill the templates for each of the publication formats. 
 
 - Open the `metadata.yml` file in the online editor using one of the methods described above
-- Give your project a title, but changing the text following the `:` on line 3 of the file
+- Give your project a title by changing the text following the `:` on line 3 of the file
 - Commit the change to the file so that it save a new version of your project in your repository (you can commit directly to the main branch)
 
 > Hint: YAML needs to be valid, so if you ever hit an error, it's a good idea to check the YAML code you're using with a [YAML validation tool](https://jsonformatter.org/yaml-validator). 
@@ -150,7 +150,7 @@ Your Lantern project is automatically configured to build a website for your pro
 
 In a minute or two, your project's website will be available at the URL provided near the top of that page.
 
-> The URL for your website will be generate based on your GitHub username and your project's repository name. For example, if your username is "ma3b3" and your repository name is "lantern-test", the URL for your website will be https://ma3b3.github.io/lantern-test/
+> The URL for your website will be generated based on your GitHub username and your project's repository name. For example, if your username is "ma3b3" and your repository name is "lantern-test", the URL for your website will be https://ma3b3.github.io/lantern-test/
 
 ### Updating Your Project
 

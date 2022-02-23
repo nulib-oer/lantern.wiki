@@ -53,8 +53,8 @@ We recommend applying standardized styles to some elements of your chapters befo
 
 Use styles for the following content types:
 
-- Chapter Titles
-- Section/ subsection Headings
+- Chapter titles
+- Section/subsection Headings
 - Paragraphs
 
 Use Word's native formatting tools for the following:
@@ -62,7 +62,7 @@ Use Word's native formatting tools for the following:
 - Footnotes & endnotes
 - Bulleted lists
 - Italics and bold
-- Block Quotes
+- Block quotes
 
 ## Adding a title, subtitle, and headings
 
@@ -99,7 +99,7 @@ For now, you can use placeholder text within your Word document so you know wher
 
 ## Converting to Markdown
 
-Lantern will convert your pre-formatted `.docx` files to Markdown. You will first need add your files to the `original/` folder in your Lantern project. At the end of this process, you will have new files ready in the `text/` folder. Your original files in the `original/` folder will remain intact. 
+Lantern will convert your properly formatted `.docx` files to Markdown. You will first need add your files to the `original/` folder in your Lantern project. At the end of this process, you will have new files ready in the `text/` folder. Your original files in the `original/` folder will remain intact. 
 
 - Go to your repository home page and click on the folder called "original"
 - In the "Add files" drop-down menu, select "Upload files"
