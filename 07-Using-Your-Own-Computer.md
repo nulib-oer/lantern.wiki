@@ -9,6 +9,7 @@ Lantern is provided as a free GitHub template repository with all of the process
 
 ### Optional Software
 
+- [Python v3.x](https://www.python.org/): for running a local web server for development purposes (useful for styling and previewing HTML)
 - [Pandoc-crossref](https://lierdakil.github.io/pandoc-crossref/): a pandoc filter for numbering figures, equations, tables and cross-references to them.
 - A [LaTeX distribution](https://www.latex-project.org/get/#tex-distributions): for LaTeX/PDF typesetting and generation (we like [TinyTeX](https://yihui.org/tinytex/))
 
@@ -30,28 +31,6 @@ Your new repository comes with a few files and folders you'll be using to add an
 - `text/`: This folder contains the textbook chapter files
 
 - `original/`: If you add `.docx`, `.odt`, or `.tex` files to this folder, you can run `bash lantern.sh convert_to_markdown` to automatically convert these files to Markdown and add them to the `text/` folder
-
-## Build Commands
-
-- `bash lantern.sh convert_to_markdown`: converts `.docx`, `.odt`, and `.tex` files found in the `original` directory to markdown format and places them in the `text` directory. You will need to create the `preproces` folder and add files to it before using this command.
-
-- `bash lantern.sh pdf`: Creates a PDF with Pandoc and [PagedJS](https://pagedjs.org/)
-
-- `bash lantern.sh html`: Creates the web version of the textbook (an `index.html` file for your textbook homepage and `.html` files for each chapter).
-
-- `bash lantern.sh epub`: Creates an EPUB of the textbook. This file can be used with e-book readers.
-
-- `bash lantern.sh docx`: Creates a Microsoft Word version of your textbook with images embedded in appropriate places throughout the text. This file can be edited by other instructors interested in reusing or remixing the textbook content using Microsoft Word or other word processing software.
-
-- `bash lantern.sh oai`: Creates an OAI-PMH file (`oai.xml`) in the `public` folder for harvesting in library cataloging systems.
-
-- `bash lantern.sh markdown`: Creates a markdown file (`.md`) for your textbook. 
-
-- `bash lantern.sh`: Builds the HTML output, but you can change add more output formats by editing [the output_format function](https://github.com/nulib-oer/lantern/blob/e6e2f0b9af7fb17c12d7fc66f8a35f7b5a24145c/lantern.sh#L11) in `lantern.sh`. Just remove the `#` before `pdf`, `epub`, `docx`, etc.
-
-- `bash lantern.sh server`: Can be used for developing the web version of the textbook locally. It requires Python 3.x for using the `http.server` module. The development version of the textbook will be available at http://localhost:8000
-
-- `bash lantern.sh reset`: Will delete the `_temp` and `public` directories that are generated when building the output formats. Think of this as a fresh start.
 
 ## Optional Windows Set-up
 
