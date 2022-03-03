@@ -2,139 +2,61 @@ Lantern is provided as a GitHub template repository with all of the processing p
 
 > This guide assumes you have already completed the [initial project setup tutorial](https://github.com/nulib-oer/lantern/wiki#tutorial-set-up-your-project) and have your own Lantern project ready on your GitHub account.
 
-## Windows Desktop Setup Tutorial
+## Desktop Setup Tutorial for Windows
 
 These instructions assume no prior experience with command line programs. _Skip ahead if you're looking for macOS instructions._
 
 ### Install Software
 
+These programs have Windows installational wizards you can use, accepting defaults:
+
 - Download and install [Pandoc](https://pandoc.org)
 - Download and install [Visual Studio Code](https://code.visualstudio.com/)
     - This is recommended; you can use any text editor
-- Download and install [Windows Terminal](https://aka.ms/terminal)
-    - This is recommended; you can use any Bash emulator
+- Download and install [GitHub Desktop](https://desktop.github.com)
+    - In GitHub Desktop, sign in with your GitHub.com credentials
 
-#### Install PagedJS
+The following programs need some explanation...
+
+#### PagedJS
 
 This is a tool that will convert HTML files to PDF using CSS rules. Lantern uses PagedJS to generate PDF because HTML and CSS is more widely known and easier to use than LaTeX.
 
 - Visit the [NodeJS website](https://nodejs.org/en/) and download the LTS version (16.14.0). This is a JavaScript runtime we'll need to install [PagedJS](https://pagedjs.org/).
 - Install NodeJS using the installation wizard, accepting the default settings.
-- Open a Windows Terminal (Press the Windows key, search "Terminal")
-    - If you see an error that says something like "npm" is not recognized. Close, then re-open Windows Terminal, and try again. It's possible we need to restart the terminal for NodeJS commands to work.
+- Open a PowerShell window (Press the Windows key, search "PowerShell")
+    - If you see an error that says something like "npm" is not recognized. Close, then re-open PowerShell, and try again. It's possible we need to restart the terminal for NodeJS commands to work.
 
 ```
 npm install -g pagedjs-cli pagedjs
 ```
 
-#### Download and Install Git
+#### Git
 
 - Downloadn and install [Git](https://git-scm.com/download/win), using the default settings, **except:**
-    - Check the box for "(NEW!) Add a Git Bash Profile to Windows Terminal"
     - Select "Use Visual Studio Code as Git's Default editor"
     - Select "Override the default branch name for new repositories"
         - This is in-line with GitHub's default branch name: `main`
     - Select "Checkout as-is, commit Unix-style line endings"
 
-#### Download and Install GitHub Desktop
+### Starting from a Project on GitHub
 
-- Download and install [GitHub Desktop](https://desktop.github.com)
-- In GitHub Desktop, sign in with your GitHub.com credentials
+You can clone (i.e. download) any repositories you started on GitHub, or you can start a new Lantern project. To start a new Lantern project:
 
-You can clone (i.e. download) any repositories you started on GitHub, or you can start a new Lantern project.
-
-To start a new Lantern project:
-
-- Go to the "Let's get started" page or select "Find" --> "New repository..." in the menu bar
+- Open GitHub Desktop
+- You should see a page that says "Let's get started"; if not, select "Find" --> "New repository..." in the menu bar
 - Select the URL tab, then enter: `nulib-oer/lantern`
 - The default name for this repository on your computer will be "lantern", but you can name this something more specific to your project by editing the "Local path" field and entering the name of your project
     - Repositories are folders on your computer. It is recommended you use all lowercase letters and separate words with a hyphen, such as "new-lantern-demo-project"
 - Click on "Clone"
-
-#### Download and Install pandoc-crossref
-
-[Pandoc-crossref](https://lierdakil.github.io/pandoc-crossref/) is a filter that handles the linking between equation, table, and figure references. This is an optional program, but is useful for any STEM-related projects.
-
-There's no "easy" way to install pandoc-crossref, unfortunately. You can visit the [releases](https://github.com/lierdakil/pandoc-crossref/releases/) page on GitHub, download the file labeled `pandoc-crossref-Windows`, extract the file contents on your computer using [7zip](https://www.7-zip.org/) or any file archiving compression tool to a secure folder on your machine, then add executable to your `%PATH%` variable. 
-
-If you're not sure how to do this, there's a semi-easy way using a command-line package manager called [Scoop](https://scoop.sh):
-
-- Open PowerShell on your computer (Press the Windows key, search for "PowerShell", then select the **Windows PowerShell** app; or open a PowerShell tab using Windows Terminal) and run this command in the window: 
+- To view the contents of this folder, click on "Repository" in the menu bar and select "Open in Visual Studio Code"
+- In Visual Studio Code, click on "Terminal" in the menu bar
+- Click on the down-arrow on the right side of the window
+- Select "Git Bash"
+- To build the sample HTML output, run in the Git Bash terminal prompt:
 
 ```
-iwr -useb get.scoop.sh | iex
-```
-
-- Install [pandoc-crossref](https://lierdakil.github.io/pandoc-crossref/):
-
-```
-scoop install pandoc-crossref
-``` 
-
-### Install Required Software on macOS
-
-_Coming soon..._
-
-## Adding your Content
-
-Your new repository comes with a few files and folders you'll be using to add and edit your manuscript content. All of these files and folders are contained in the `source` directory. These are the **only** files and folders you will need to edit to use Lantern for your textbook project.
-
-- `text/`: This folder contains the textbook chapter files
-
-- `original/`: If you add `.docx`, `.odt`, or `.tex` files to this folder, you can run `bash lantern.sh convert` to automatically convert these files to Markdown and add them to the `text/` folder
-
-### Download Your Project from GitHub
-
-Since you've already set up a Lantern project on GitHub, you will want to have a local copy on your computer.
-
-- Open Git Bash. You will be in your user's "home" directory. You can view the path to your current directory:
-
-```
-pwd
-``` 
-
-- To change directories into your "Documents" folder, run:
-
-```
-cd Documents
-```
-
-- Let's make a new directory for your lantern projects:
-
-```
-mkdir lantern-projects
-```
-
-- Now let's move into that directory:
-
-```
-cd lantern-projects
-```
-
-Your project on GitHub has a URL that looks something like `https://github.com/USERNAME/PROJECT-NAME`. You can download your project using the `git clone` command, which not only downloads a copy of your project but also let's you track and sync changes between your local copy on your computer and your remote copy on GitHub. 
-
-- Download your project with this command, adjusted with the URL to your project (be sure to include the `.git` at the end of URL):
-
-```
-git clone https://github.com/USERNAME/PROJECT-NAME.git
-```
-
-- Now, let's move into the new project directory (swap "PROJECT-NAME" with the name of your project):
-
-```
-cd PROJECT-NAME
-```
-
-- View the contents of this folder:
-
-```
-ls
-```
-
-- To build the sample HTML output, run:
-
-```
-bash lantern.sh
+bash lantern.sh html
 ```
 
 The output HTML files of the project will be in the `public` folder. You can now open this folder with Visual Studio Code to edit the files and add your content.
@@ -203,3 +125,23 @@ If everything seems to work, you can delete or edit any of the files in the `tex
 - [Python v3.x](https://www.python.org/): for running a local web server for development purposes (useful for styling and previewing HTML)
 - [Pandoc-crossref](https://lierdakil.github.io/pandoc-crossref/): a pandoc filter for numbering figures, equations, tables and cross-references to them.
 - A [LaTeX distribution](https://www.latex-project.org/get/#tex-distributions): for LaTeX/PDF typesetting and generation (we like [TinyTeX](https://yihui.org/tinytex/))
+
+#### Tips for Installing pandoc-crossref
+
+[Pandoc-crossref](https://lierdakil.github.io/pandoc-crossref/) is a filter that handles the linking between equation, table, and figure references. This is an optional program, but is useful for any STEM-related projects.
+
+There's no "easy" way to install pandoc-crossref, unfortunately. You can visit the [releases](https://github.com/lierdakil/pandoc-crossref/releases/) page on GitHub, download the file labeled `pandoc-crossref-Windows`, extract the file contents on your computer using [7zip](https://www.7-zip.org/) or any file archiving compression tool to a secure folder on your machine, then add executable to your `%PATH%` variable. 
+
+If you're not sure how to do this, there's a semi-easy way using a command-line package manager called [Scoop](https://scoop.sh):
+
+- Open PowerShell on your computer (Press the Windows key, search for "PowerShell", then select the **Windows PowerShell** app) and run this command in the window: 
+
+```
+iwr -useb get.scoop.sh | iex
+```
+
+- Install [pandoc-crossref](https://lierdakil.github.io/pandoc-crossref/):
+
+```
+scoop install pandoc-crossref
+``` 
