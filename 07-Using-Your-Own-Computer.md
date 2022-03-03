@@ -2,32 +2,67 @@ Lantern is provided as a GitHub template repository with all of the processing p
 
 > This guide assumes you have already completed the [initial project setup tutorial](https://github.com/nulib-oer/lantern/wiki#tutorial-set-up-your-project) and have your own Lantern project ready on your GitHub account.
 
-## Desktop Setup Tutorial
+## Windows Desktop Setup Tutorial
 
 These instructions assume no prior experience with command line programs. _Skip ahead if you're looking for macOS instructions._
 
-### Install Required Software on Windows
+### Install Software
 
+- Download and install [Pandoc](https://pandoc.org)
 - Download and install [Visual Studio Code](https://code.visualstudio.com/)
-- Open PowerShell on your computer (Press the Windows key, search for "PowerShell", then select the **Windows PowerShell** app) and run this command in the window: 
+    - This is recommended; you can use any text editor
+- Download and install [Windows Terminal](https://aka.ms/terminal)
+    - This is recommended; you can use any Bash emulator
+
+#### Install PagedJS
+
+This is a tool that will convert HTML files to PDF using CSS rules. Lantern uses PagedJS to generate PDF because HTML and CSS is more widely known and easier to use than LaTeX.
+
+- Visit the [NodeJS website](https://nodejs.org/en/) and download the LTS version (16.14.0). This is a JavaScript runtime we'll need to install [PagedJS](https://pagedjs.org/).
+- Install NodeJS using the installation wizard, accepting the default settings.
+- Open a Windows Terminal (Press the Windows key, search "Terminal")
+    - If you see an error that says something like "npm" is not recognized. Close, then re-open Windows Terminal, and try again. It's possible we need to restart the terminal for NodeJS commands to work.
+
+```
+npm install -g pagedjs-cli pagedjs
+```
+
+#### Download and Install Git
+
+- Downloadn and install [Git](https://git-scm.com/download/win), using the default settings, **except:**
+    - Check the box for "(NEW!) Add a Git Bash Profile to Windows Terminal"
+    - Select "Use Visual Studio Code as Git's Default editor"
+    - Select "Override the default branch name for new repositories"
+        - This is in-line with GitHub's default branch name: `main`
+    - Select "Checkout as-is, commit Unix-style line endings"
+
+#### Download and Install GitHub Desktop
+
+- Download and install [GitHub Desktop](https://desktop.github.com)
+- In GitHub Desktop, sign in with your GitHub.com credentials
+
+You can clone (i.e. download) any repositories you started on GitHub, or you can start a new Lantern project.
+
+To start a new Lantern project:
+
+- Go to the "Let's get started" page or select "Find" --> "New repository..." in the menu bar
+- Select the URL tab, then enter: `nulib-oer/lantern`
+- The default name for this repository on your computer will be "lantern", but you can name this something more specific to your project by editing the "Local path" field and entering the name of your project
+    - Repositories are folders on your computer. It is recommended you use all lowercase letters and separate words with a hyphen, such as "new-lantern-demo-project"
+- Click on "Clone"
+
+#### Download and Install pandoc-crossref
+
+[Pandoc-crossref](https://lierdakil.github.io/pandoc-crossref/) is a filter that handles the linking between equation, table, and figure references. This is an optional program, but is useful for any STEM-related projects.
+
+There's no "easy" way to install pandoc-crossref, unfortunately. You can visit the [releases](https://github.com/lierdakil/pandoc-crossref/releases/) page on GitHub, download the file labeled `pandoc-crossref-Windows`, extract the file contents on your computer using [7zip](https://www.7-zip.org/) or any file archiving compression tool to a secure folder on your machine, then add executable to your `%PATH%` variable. 
+
+If you're not sure how to do this, there's a semi-easy way using a command-line package manager called [Scoop](https://scoop.sh):
+
+- Open PowerShell on your computer (Press the Windows key, search for "PowerShell", then select the **Windows PowerShell** app; or open a PowerShell tab using Windows Terminal) and run this command in the window: 
 
 ```
 iwr -useb get.scoop.sh | iex
-```
-This command will download and install [Scoop](https://scoop.sh), a command-line installer for Windows. We will be using Scoop to download and install the rest of the software we need.
-
-Once you have Scoop, you can install the rest of Lantern's required software by running these commands in PowerShell:
-
-- Install [Git](https://git-scm.com/) and [Git Bash](https://gitforwindows.org/):
-
-```
-scoop install git
-```
-
-- Install [Pandoc](https://pandoc.org):
-
-```
-scoop install pandoc
 ```
 
 - Install [pandoc-crossref](https://lierdakil.github.io/pandoc-crossref/):
@@ -35,30 +70,6 @@ scoop install pandoc
 ```
 scoop install pandoc-crossref
 ``` 
-
-- Install the Long-Term Support version of NodeJS (16.14.0) and `npm`, the NodeJS Package Manager: 
-
-```
-scoop install nodejs-lts
-```
-
-- Install the command-line version of [PagedJS](https://pagedjs.org/documentation/2-getting-started-with-paged.js/#command-line-version):
- 
-```
-npm install -g pagedjs-cli pagedjs
-``` 
-
-- Check to make sure `pagedjs-cli` was installed properly by running this command:
-
-```
-pagedjs-cli --version
-```
-
-If you see a number returned in the command prompt, you're all set!
-
-> Note: PDFs are generated by Lantern using PagedJS, which transforms HTML documents to PDF. Lantern provides HTML templates and configurations for styling PDF using this method. If you prefer to typeset your PDFs with LaTeX, you will need a LaTeX distribution on your computer. We recommend [TinyTex](https://yihui.org/tinytex/). You can install TinyTeX with Scoop by running this command: `scoop install tinytex`
-
-You can now close your PowerShell window. From now on, Lantern will need the **Git Bash** terminal. To open Git Bash, click on the Windows key, search for "Git Bash", then select the "Git Bash App".
 
 ### Install Required Software on macOS
 
