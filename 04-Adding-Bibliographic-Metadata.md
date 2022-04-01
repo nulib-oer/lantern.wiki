@@ -6,6 +6,62 @@ The primary metadata file is `metadata.yml`. This is a YAML file that is intende
 
 You can define your own metadata by editing `metadata.yml` and the relevant template file from the `templates/` directory. For a more information on the possibilities of metadata and templates, take a look at the [Pandoc Templates](https://pandoc.org/MANUAL.html#templates) documentation. 
 
+Lantern requires `title`, `author`, and `description` at a minimum. 
+
+## Full Example
+
+Here's a template you can use containing all available fields:
+
+```yml
+# publication data
+
+title:
+subtitle:
+date: # YYYY
+doi:
+isbn-p:
+isbn-e:
+url: 
+lang: # default is en-us
+keywords:
+  -
+subjects:
+  -
+contributor:
+  - 
+description: |
+  blah blah blah
+
+copyright:
+  holder: 
+  statement:  
+  statement-uri: 
+  license: 
+  license-uri:
+  exceptions:    
+    -
+  attribution: |
+    blah blah blah  
+
+# author data
+
+author:
+  - name:
+    affiliation: 
+    bio: |
+      blah blah blah
+
+# publisher data
+
+publisher:
+  name:
+  location:
+  url:
+  disclaimer_url:
+  disclaimer_text: |
+    blah blah blah
+```
+
 ## Bibliographic Information
 
 - `title`: the title of your work. If the title contains punctuation, wrap the title in quotes (example: `title: "Long Day's Journey Into Night"`) or format it as a literal block (see: `description` below).
@@ -46,7 +102,7 @@ description: |
 
 - `isbn-e`: the International Standard Book Number (ISBN) of the e-book version
 
-- `website`: the website URL for the book
+- `url`: the website URL for the book
 
 - `keywords`: Any specific keywords to describe the book. Write each entry as a list item: on a new line, indented, beginning with a hyphen (`-`).
 
@@ -86,6 +142,15 @@ copyright:
 
     - `exceptions`: Similar fields to `keywords` or `subjects`, this represents a list of items within the book that are **not** covered by the license. This appears on the copyright page of the book. An alternative to using this field is to label the exceptions as such as they appear throughout the book. 
 
+```
+publisher:
+  name:
+  location:
+  url:
+  disclaimer_url:
+  disclaimer_text:
+
+```
 - `publisher`: Contains several subfields about the publisher of the book.
 
     - `name`: The name of the publishing organization
