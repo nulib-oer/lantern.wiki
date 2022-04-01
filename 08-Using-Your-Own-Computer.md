@@ -2,13 +2,12 @@ Lantern is provided as a GitHub template repository with all of the processing p
 
 > This guide assumes you have already completed the [initial project setup tutorial](https://github.com/nulib-oer/lantern/wiki#tutorial-set-up-your-project) and have your own Lantern project ready on your GitHub account.
 
-## Desktop Setup Tutorial for Windows
+## Install Software
 
-These instructions assume no prior experience with command line programs. _Skip ahead if you're looking for macOS instructions._
-
-### Install Software
-
-These programs have Windows installational wizards you can use, accepting defaults:
+<details>
+<summary>Windows</summary>
+  
+These programs have Windows installationa wizards you can use, accepting defaults:
 
 - Download and install [Pandoc](https://pandoc.org)
 - Download and install [Visual Studio Code](https://code.visualstudio.com/)
@@ -16,9 +15,10 @@ These programs have Windows installational wizards you can use, accepting defaul
 - Download and install [GitHub Desktop](https://desktop.github.com)
     - In GitHub Desktop, sign in with your GitHub.com credentials
 
+
 The following programs need some explanation...
 
-#### PagedJS
+### PagedJS
 
 This is a tool that will convert HTML files to PDF using CSS rules. Lantern uses PagedJS to generate PDF because HTML and CSS is more widely known and easier to use than LaTeX.
 
@@ -31,15 +31,48 @@ This is a tool that will convert HTML files to PDF using CSS rules. Lantern uses
 npm install -g pagedjs-cli pagedjs
 ```
 
-#### Git
+### Git
 
-- Downloadn and install [Git](https://git-scm.com/download/win), using the default settings, **except:**
+- Download and install [Git](https://git-scm.com/download/win), using the default settings, **except:**
     - Select "Use Visual Studio Code as Git's Default editor"
     - Select "Override the default branch name for new repositories"
         - This is in-line with GitHub's default branch name: `main`
     - Select "Checkout as-is, commit Unix-style line endings"
 
-### Starting from a Project on GitHub
+</details>
+
+***
+
+<details>
+<summary>macOS</summary>
+  
+- Download and install [Visual Studio Code](https://code.visualstudio.com/)
+    - This is recommended; you can use any text editor
+- Download and install [Git](https://git-scm.com/downloads)
+- Download and install [GitHub Desktop](https://desktop.github.com)
+    - In GitHub Desktop, sign in with your GitHub.com credentials
+
+### Homebrew Package Manager
+
+Homebrew is a popular software package manager for macOS (and Linux). We can use it to install the remaining programs. Visit the [Homebrew homepage](https://brew.sh/) to install it. 
+
+Once you have it, run this command to install [Pandoc](https://pandoc.org/), [pandoc-crossref](https://github.com/lierdakil/pandoc-crossref), and [NodeJS](https://nodejs.org/en/):
+
+```
+brew install pandoc pandoc-crossref node@16
+```
+
+Then, run this command to install [PagedJS]:
+
+```
+npm install -g pagedjs-cli pagedjs
+```
+
+</details>
+
+***
+
+## Starting from a Project on GitHub
 
 You can clone (i.e. download) any repositories you started on GitHub, or you can start a new Lantern project. To start a new Lantern project:
 
