@@ -41,8 +41,6 @@ npm install -g pagedjs-cli pagedjs
 
 </details>
 
-***
-
 <details>
 <summary>macOS</summary>
   
@@ -68,9 +66,15 @@ Then, run this command to install [PagedJS]:
 npm install -g pagedjs-cli pagedjs
 ```
 
-</details>
+### Optional: LaTex
 
-***
+If you'll be working on projects containing content for mathematics or the physical sciences, you might prefer to format equations and figures with LaTeX. In this case, you'll need a LaTeX distribution installed on your system. There are many out there. You can install BasicTeX, for example, with Homebrew:
+
+```
+brew install --cask basictex
+```
+
+</details>
 
 ## Starting from a Project on GitHub
 
