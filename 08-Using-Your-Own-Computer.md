@@ -2,7 +2,19 @@ Lantern is provided as a GitHub template repository with all of the processing p
 
 > This guide assumes you have already completed the [initial project setup tutorial](https://github.com/nulib-oer/lantern/wiki#tutorial-set-up-your-project) and have your own Lantern project ready on your GitHub account.
 
-## Install Software
+## Required Software
+
+- [Pandoc](https://pandoc.org/): a universal document converter
+- [PagedJS: Command line version](https://pagedjs.org/documentation/2-getting-started-with-paged.js/#command-line-version) (which itself requires [nodejs](https://nodejs.org/en/) and [npm](https://www.npmjs.com/)): for generating PDFs
+- (Windows only) [Git Bash](https://gitforwindows.org/): for running bash scripts and a few [GNU](https://www.gnu.org/) utilities
+
+### Optional Software
+
+- [Python v3.x](https://www.python.org/): for running a local web server for development purposes (useful for styling and previewing HTML)
+- [Pandoc-crossref](https://lierdakil.github.io/pandoc-crossref/): a pandoc filter for numbering figures, equations, tables and cross-references to them.
+- A [LaTeX distribution](https://www.latex-project.org/get/#tex-distributions): for LaTeX/PDF typesetting and generation (we like [TinyTeX](https://yihui.org/tinytex/))
+
+## Installation Tips
 
 <details>
 <summary>Windows</summary>
@@ -38,6 +50,26 @@ npm install -g pagedjs-cli pagedjs
     - Select "Override the default branch name for new repositories"
         - This is in-line with GitHub's default branch name: `main`
     - Select "Checkout as-is, commit Unix-style line endings"
+
+#### Tips for Installing pandoc-crossref
+
+[Pandoc-crossref](https://lierdakil.github.io/pandoc-crossref/) is a filter that handles the linking between equation, table, and figure references. This is an optional program, but is useful for any STEM-related projects.
+
+There's no "easy" way to install pandoc-crossref, unfortunately. You can visit the [releases](https://github.com/lierdakil/pandoc-crossref/releases/) page on GitHub, download the file labeled `pandoc-crossref-Windows`, extract the file contents on your computer using [7zip](https://www.7-zip.org/) or any file archiving compression tool to a secure folder on your machine, then add executable to your `%PATH%` variable. 
+
+If you're not sure how to do this, there's a semi-easy way using a command-line package manager called [Scoop](https://scoop.sh):
+
+- Open PowerShell on your computer (Press the Windows key, search for "PowerShell", then select the **Windows PowerShell** app) and run this command in the window: 
+
+```
+iwr -useb get.scoop.sh | iex
+```
+
+- Install [pandoc-crossref](https://lierdakil.github.io/pandoc-crossref/):
+
+```
+scoop install pandoc-crossref
+``` 
 
 </details>
 
@@ -151,34 +183,28 @@ The output HTML files of the project will be in the `public` folder. You can now
 
 If everything seems to work, you can delete or edit any of the files in the `text` directory. 
 
-## Required Software
+### Troubleshooting PDF Output on Windows
 
-- [Pandoc](https://pandoc.org/): a universal document converter
-- [PagedJS: Command line version](https://pagedjs.org/documentation/2-getting-started-with-paged.js/#command-line-version) (which itself requires [nodejs](https://nodejs.org/en/) and [npm](https://www.npmjs.com/)): for generating PDFs
-- (Windows only) [Git Bash](https://gitforwindows.org/): for running bash scripts and a few [GNU](https://www.gnu.org/) utilities
+If you get the error error `pagedjs-cli not found. Please select a different --pdf-engine` after running `bash lantern pdf`, do the following:
 
-### Optional Software
-
-- [Python v3.x](https://www.python.org/): for running a local web server for development purposes (useful for styling and previewing HTML)
-- [Pandoc-crossref](https://lierdakil.github.io/pandoc-crossref/): a pandoc filter for numbering figures, equations, tables and cross-references to them.
-- A [LaTeX distribution](https://www.latex-project.org/get/#tex-distributions): for LaTeX/PDF typesetting and generation (we like [TinyTeX](https://yihui.org/tinytex/))
-
-#### Tips for Installing pandoc-crossref
-
-[Pandoc-crossref](https://lierdakil.github.io/pandoc-crossref/) is a filter that handles the linking between equation, table, and figure references. This is an optional program, but is useful for any STEM-related projects.
-
-There's no "easy" way to install pandoc-crossref, unfortunately. You can visit the [releases](https://github.com/lierdakil/pandoc-crossref/releases/) page on GitHub, download the file labeled `pandoc-crossref-Windows`, extract the file contents on your computer using [7zip](https://www.7-zip.org/) or any file archiving compression tool to a secure folder on your machine, then add executable to your `%PATH%` variable. 
-
-If you're not sure how to do this, there's a semi-easy way using a command-line package manager called [Scoop](https://scoop.sh):
-
-- Open PowerShell on your computer (Press the Windows key, search for "PowerShell", then select the **Windows PowerShell** app) and run this command in the window: 
+Run (in Git Bash):
 
 ```
-iwr -useb get.scoop.sh | iex
+where pagedjs-cli
 ```
 
-- Install [pandoc-crossref](https://lierdakil.github.io/pandoc-crossref/):
+Copy the path that includes the `.cmd` extention (e.g. `C:\Users\...\pagedjs-cli.cmd)`)
 
+Open `settings/pdf.yml` and change:
+
+```yml
+pdf-engine: pagedjs-cli
 ```
-scoop install pandoc-crossref
-``` 
+
+to:
+
+```yml
+pdf-engine: 'C:\Users\...\pagedjs-cli.cmd)'
+```
+
+Then try again: `bash lantern.sh pdf`
