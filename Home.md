@@ -98,6 +98,7 @@ Your new repository comes with a few files and folders you'll be using to add an
 
 - `original/`: Keep your original `.docx`, `.odt`, or `.tex` files in this folder. Lantern will automatically convert these files to Markdown and add them to the `text/` folder for you.
 - `text/`: Store your project's content files in Markdown format, such as chapter files. Every `.md` file in this folder will be included in your publication. You can create a subdirectory called "drafts" to store `.md` files that will **not** be included in the publication.
+- `images/`: Store your project's image files files in this directory.
 - `templates/`: Contains template files for each publication format. You can edit these files if you want to change, for example, the markup used for the HTML outputs.
 - `settings/`: Contains [Pandoc Default settings](https://pandoc.org/MANUAL.html#default-files) and options for specifying how Pandoc should handle the input and output files, including things like PDF page settings and default labels (e.g. "Contents").
 - `lib/`: Contains technical files required by Lantern to process your project's output formats, such as scripts, styles, and dependencies.
