@@ -37,11 +37,13 @@ This is a tool that will convert HTML files to PDF using CSS rules. Lantern uses
 - Visit the [NodeJS website](https://nodejs.org/en/) and download the LTS version (16.14.0). This is a JavaScript runtime we'll need to install [PagedJS](https://pagedjs.org/).
 - Install NodeJS using the installation wizard, accepting the default settings.
 - Open a PowerShell window (Press the Windows key, search "PowerShell")
-    - If you see an error that says something like "npm" is not recognized. Close, then re-open PowerShell, and try again. It's possible we need to restart the terminal for NodeJS commands to work.
+    - If you see an error that says something like "npm" is not recognized. Close, then re-open PowerShell, and try again. It's possible we need to restart the terminal for NodeJS commands to work. 
+- After running the below command, any terminal messages that are not errors (such as warnings or vulnerabilities) can be ignored. 
 
 ```
 npm install -g pagedjs-cli pagedjs
 ```
+
 
 ### Git
 
@@ -156,7 +158,7 @@ mkdir lantern-projects
 cd lantern-projects
 ```
 
-_Suppose you want to start a new project about statistics. Let's use the Lantern template repository on GitHub to create a new folder on our computer for our your project (replace "my-project" in the following command with whatever project name you want):_
+_Suppose you want to start a new project about statistics. Let's use the Lantern template repository on GitHub to create a new folder on your computer for your project (replace "my-project" in the following command with whatever project name you want):_
 
 ```
 git clone https://github.com/nulib-oer/lantern.git my-project
@@ -185,7 +187,7 @@ If everything seems to work, you can delete or edit any of the files in the `tex
 
 ### Troubleshooting PDF Output on Windows
 
-If you get the error error `pagedjs-cli not found. Please select a different --pdf-engine` after running `bash lantern pdf`, do the following:
+If you get the error `pagedjs-cli not found. Please select a different --pdf-engine` after running `bash lantern pdf`, do the following:
 
 Run (in Git Bash):
 
