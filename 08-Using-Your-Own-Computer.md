@@ -130,7 +130,20 @@ You can clone (i.e. download) any repositories you started on GitHub, or you can
 bash lantern.sh html
 ```
 
-The output HTML files of the project will be in the `public` folder. You can now open this folder with Visual Studio Code to edit the files and add your content.
+The output HTML files of the project will be in the `public` folder. You can now open this folder with Visual Studio Code to edit the files and add your content. 
+
+If everything seems to work, you can delete the sample chapter in the text folder and begin adding your own content.
+
+### Adding your own content
+
+- Locate your project folder on your computer
+- Add your individual manuscript files (.docx format) to the 'original' folder
+- To convert the files to Markdown format for editing, go back to Visual Studio Code and run in the Git Bash terminal prompt:
+
+```
+bash lantern.sh convert
+```
+The output Markdown files of the project will be in the 'text' folder. Open the folder with Visual Studio Code to edit and preview before publishing.
 
 ## Starting from Scratch: Using Lantern without GitHub
 
@@ -183,7 +196,18 @@ bash lantern.sh
 
 The output HTML files of the project will be in the `public` folder. You can now open this folder with Visual Studio Code to edit the files and add your content.
 
-If everything seems to work, you can delete or edit any of the files in the `text` directory. 
+If everything seems to work, you can delete the sample chapter in the 'text' folder and begin adding your own content.
+
+### Adding your own content
+
+- Locate your project folder on your computer
+- Add your individual manuscript files (.docx format) to the 'original' folder
+- To convert the files to Markdown format for editing, go back to Visual Studio Code and run in the Git Bash terminal prompt:
+
+```
+bash lantern.sh convert
+```
+The output Markdown files of the project will be in the 'text' folder. Open the folder using Visual Studio Code to edit and preview before publishing.
 
 ### Troubleshooting PDF Output on Windows
 
