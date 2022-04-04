@@ -19,7 +19,7 @@ Lantern is provided as a GitHub template repository with all of the processing p
 <details>
 <summary>Windows</summary>
   
-These programs have Windows installationa wizards you can use, accepting defaults:
+These programs have Windows installation wizards you can use, accepting defaults:
 
 - Download and install [Pandoc](https://pandoc.org)
 - Download and install [Visual Studio Code](https://code.visualstudio.com/)
