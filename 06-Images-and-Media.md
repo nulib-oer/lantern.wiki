@@ -2,18 +2,23 @@ Lantern supports adding images and embedding video or audio from third-party str
 
 ## Images
 
-Add image elements to your textbook chapters using this syntax:
+Add images to the `images/` folder in our project, then reference the image file using this syntax in your markdown files:
 
 ```
-![Alt Text / Image Caption](filename.png "optional image title")
+![Alt Text / Image Caption](images/filename.png "optional image title")
 ```
+
 Images are block elements that need to be on their own lines, separated by empty lines, like paragraphs. 
 
 ### Managing Your Images
 
 Store your images in the `/images/` folder. We recommend using simple filenames to easily reference your images in the source text and also manage them within the folder. When you're building your output formats, the images will be copied to the `/public/` folder.
 
-Image file names must not contain any spaces or special characters. We recommend using lowercase filenames with underscores (`_`) or hyphens (`-`) to separate words. 
+Image file names must not contain any spaces or special characters. We recommend using lowercase filenames with underscores (`_`) or hyphens (`-`) to separate words. You can organize your images into subfolders within the `images/` folder; just make sure you include the relative path to the images:
+
+```
+![Alt Text / Image Caption](images/subfolder/sub-subfolder/filename.png "optional image title")
+```
 
 [PNG](https://en.wikipedia.org/wiki/Portable_Network_Graphics) and [JPEG](https://en.wikipedia.org/wiki/JPEG) file formats give the best results. We recommend PNG files for computer graphics and JPEG files for photos. Be mindful of the image dimensions. You can use basic image viewing software on your computers to scale the image to no wider than 800px. This will help keep the file size small, lower your storage needs, and improve the page load / download performance of your resulting output formats.
 
