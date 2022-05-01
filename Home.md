@@ -124,7 +124,20 @@ And select "Go to Repository"
 
 ![Application menu drop-down options](https://user-images.githubusercontent.com/24395592/148450386-27d44d92-d3c5-4311-9399-7cc0ed141ce7.png)
 
-### Give Your Project a Title
+### Set Up Your Project's Website
+
+Your Lantern project is automatically configured to build a website for your project, but you'll need to enable both the [GitHub Actions](https://github.com/features/actions) and the [GitHub Pages](https://pages.github.com/) service in order for the website to become available.
+
+#### Enable GitHub Actions
+
+- Click on the "Settings" tab on your repository
+- Click on the "Actions" button in the sidebar
+- Scroll down to "Workflow Permissions"
+- Select "Read and write permissions
+
+![Screenshot of Settings Tab/ Actions View in GH interface](https://user-images.githubusercontent.com/72669024/166161181-7f2ce6bb-2f18-4fd2-bb91-de6c1a5657b5.png)
+
+#### Give Your Project a Title
 
 Your final project will need bibliographic metadata in order to be indexed by search engines and library catalogs. Lantern stores metadata about the OER in a YAML file (`metadata.yml`). The information stored in the YAML file will be used to fill the templates for each of the publication formats. 
 
@@ -134,11 +147,7 @@ Your final project will need bibliographic metadata in order to be indexed by se
 
 > Hint: YAML needs to be valid, so if you ever hit an error, it's a good idea to check the YAML code you're using with a [YAML validation tool](https://jsonformatter.org/yaml-validator). 
 
-### Set Up Your Project's Website
-
-Your Lantern project is automatically configured to build a website for your project, but you'll need to enable the [GitHub Pages](https://pages.github.com/) service in order for the website to become available.
-
-- Click on the "Settings" tab on your repository
+#### Enable GitHub Pages
 
 ![Screenshot of Settings Tab in GH interface](https://user-images.githubusercontent.com/24395592/148438988-18bed12a-2dc1-4132-b8b6-afd80ec4fdbf.png)
 
